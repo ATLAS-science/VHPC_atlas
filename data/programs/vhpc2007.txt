@@ -1,0 +1,13 @@
+# VHPC 2007 (2nd VHPC), held with Euro-Par 2007
+# source: dblp (conf/europar) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Virtualization Techniques in Network Emulation Systems | Roberto Canonico {Roberto Canonico Dblpiexgfhc}; Pasquale Di Gennaro {Pasquale Di Gennaro Dblpiixebjj}; Vittorio Manetti {Vittorio Manetti Dblpijxfcbc}; Giorgio Ventre {Giorgio Ventre Dblpaexbeia}
+SOA Based Control Plane for Virtual Clusters | Paolo Anedda {Paolo Anedda Dblpjaxeiid}; Simone Manca {Simone Manca Dblpgdxfida}; Massimo Gaggero {Massimo Gaggero Dblpgaxgfgg}; Gianluigi Zanetti {Gianluigi Zanetti Dblpcaxgjde}
+Grid Virtual Laboratory Architecture | Eduardo Grosclaude {Eduardo Grosclaude Dblpaexfaca}; Francisco López Luro {Francisco López Luro Dblphgxfgej}; Mario Leandro Bertogna {Mario Leandro Bertogna Dblpcaxfgag}
+Information Service of Virtual Machine Pool for Grid Computing | Marcel Kunze {Marcel Kunze Dblpdbxfcdg}; Lizhe Wang {Lizhe Wang Dblpwxlizhewang}
+Virtual Cluster Management with Xen | Nikhil Bhatia {Nikhil Bhatia Dblphcxbjje}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}
+Deploying and Managing Xen Sites with XSM | Felipe Franciosi {Felipe Franciosi Dblpdixffhh}; Jean Paulo Orengo {Jean Paulo Orengo Dblpejxbfdg}; Mauro Storch {Mauro Storch Dblpfhxciga}; Felipe G. Grazziotin {Felipe G. Grazziotin Dblpdacxbabc}; Tiago Ferreto {Tiago Ferreto Dblphixdaae}; César A. F. De Rose {César A. F. De Rose Dblpjfxfbjj}
+Xen Management with SmartFrog | Xavier Grehant {Xavier Grehant Dblphbxfjfb}; Olivier Pernet {Olivier Pernet Dblpagxdbbj}; Sverre Jarp {Sverre Jarp Dblpiexjja}; Isabelle M. Demeure {Isabelle M. Demeure Dblpdxisabellemdemeure}; Peter Toft {Peter Toft Dblpdfxgfbi}
+Integrating Xen with the Quattor Fabric Management System | Stephen Childs {Stephen Childs Dblpebxjhe}; Brian A. Coghlan {Brian A. Coghlan Dblpidxfeei}
+Getting 10 Gb/s from Xen: Safe and Fast Device Access from Unprivileged Domains | Kieran Mansley {Kieran Mansley Dblpfcxdiig}; Greg Law {Greg Law Dblpeaxbjhf}; David Riddoch {David Riddoch Dblpfcxbedd}; Guido Barzini {Guido Barzini Dblpgexcge}; Neil Turton {Neil Turton Dblpjgxhjc}; Steven Pope {Steven Pope Dblpaixgjaj}

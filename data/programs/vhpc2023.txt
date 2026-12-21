@@ -1,0 +1,9 @@
+# VHPC 2023 (18th VHPC), held with ISC 2023
+# source: dblp (conf/supercomputer) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Improving Live Migration Efficiency in QEMU: A Paravirtualized Approach | Filippo Storniolo {Filippo Storniolo Dblpdffxcaji}; Luigi Leonardi {Luigi Leonardi Dblpddhxagid}; Giuseppe Lettieri {Giuseppe Lettieri Dblpchxeccc}
+Performance Losses with Virtualization: Comparing Bare Metal to VMs and Containers | Jonatan Baumgartner {Jonatan Baumgartner Dblpdffxciie}; Christophe Lillo {Christophe Lillo Dblpdffxcjdb}; Sébastien Rumley {Sébastien Rumley Dblphbxbijb}
+Real-Time Unikernels: A First Look | Luca Abeni {Luca Abeni Dblpcbxdbha}
+Accelerating Scientific Applications with the Quantum Edge: A Drug Design Use Case | Vincenzo De Maio {Vincenzo De Maio Dblpbghxhjbc}; Ivona Brandic {Ivona Brandic Dblphbxcbdg}
+Event-Driven Chaos Testing for Containerized Applications | Fotis Nikolaidis {Fotis Nikolaidis Dblpccexbfbc}; Antony Chazapis {Antony Chazapis Dblpdaxdggh}; Manolis Marazakis {Manolis Marazakis Dblpjaxdhae}; Angelos Bilas {Angelos Bilas Dblpjgxefhi}

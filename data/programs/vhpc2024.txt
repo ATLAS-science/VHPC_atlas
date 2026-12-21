@@ -1,0 +1,9 @@
+# VHPC 2024 (19th VHPC), held with Euro-Par 2024
+# source: dblp (conf/europar) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+An Investigation of the Linux Virtual Networking Latencies | Luca Abeni {Luca Abeni Dblpcbxdbha}; Harald Gustafsson {Harald Gustafsson Dblpaaxdfbi}; Fredrik Svensson {Fredrik Svensson Dblpcaxiji}; Tommaso Cucinotta {Tommaso Cucinotta Dblpjjxbcce}
+Performance Implications of SEV Virtual Machine Live Migration | Jian-Lin Li {Jian-Lin Li Dblpbfxbdb}; Shih-Wei Li {Shih-Wei Li Dblpbiexidca}
+Boosting Serverless Computing: A Survey on Architecture Designs and Accelerator Support for Serverless Platforms | Valerio Besozzi {Valerio Besozzi Dblpdeaxebic}; Patrizio Dazzi {Patrizio Dazzi Dblpdxpatriziodazzi}
+LLMs for Virtualized Networking Infrastructures: An Industrial Report | Luigi Pannocchi {Luigi Pannocchi Dblpcacxhgjg}; Sourav Lahiri {Sourav Lahiri Dblpdddxifef}; Silvia Fichera {Silvia Fichera Dblpbhaxeaid}; Antonino Artale {Antonino Artale Dblpcgcxagbf}; Tommaso Cucinotta {Tommaso Cucinotta Dblpjjxbcce}
+Towards Using Partitioned GPU Virtual Functions for Mixture of Experts | Vignesh Chander {Vignesh Chander Dblpeahxehbh}; Tony Yi {Tony Yi Dblpeahxehdd}; Jerry Jiang {Jerry Jiang Dblpbifxecfh}; Vamsi Alla {Vamsi Alla Dblpdidxecaf}

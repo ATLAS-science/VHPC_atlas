@@ -1,0 +1,109 @@
+# One row per programme item of VHPC. Read by tools/import_items.py. edition: the year, 2019b = the second edition of 2019.
+edition	kind	title	people	source
+2007	paper	Virtualization Techniques in Network Emulation Systems	Roberto Canonico#84/6572;Pasquale Di Gennaro#88/4199;Vittorio Manetti#89/5212;Giorgio Ventre#04/1480	dblp:conf/europar/CanonicoGMV07
+2007	paper	SOA Based Control Plane for Virtual Clusters	Paolo Anedda#90/4883;Simone Manca#63/5830;Massimo Gaggero#60/6566;Gianluigi Zanetti#20/6934	dblp:conf/europar/AneddaMGZ07
+2007	paper	Grid Virtual Laboratory Architecture	Eduardo Grosclaude#04/5020;Francisco López Luro#76/5649;Mario Leandro Bertogna#20/5606	dblp:conf/europar/GrosclaudeLB07
+2007	paper	Information Service of Virtual Machine Pool for Grid Computing	Marcel Kunze#31/5236;Lizhe Wang#w/LizheWang	dblp:conf/europar/KunzeW07
+2007	paper	Virtual Cluster Management with Xen	Nikhil Bhatia#72/1994;Jeffrey S. Vetter#13/5280	dblp:conf/europar/BhatiaV07
+2007	paper	Deploying and Managing Xen Sites with XSM	Felipe Franciosi#38/5577;Jean Paulo Orengo#49/1536;Mauro Storch#57/2860;Felipe G. Grazziotin#302/1012;Tiago Ferreto#78/3004;César A. F. De Rose#95/5199	dblp:conf/europar/FranciosiOSGFR07
+2007	paper	Xen Management with SmartFrog	Xavier Grehant#71/5951;Olivier Pernet#06/3119;Sverre Jarp#84/990;Isabelle M. Demeure#d/IsabelleMDemeure;Peter Toft#35/6518	dblp:conf/europar/GrehantPJDT07
+2007	paper	Integrating Xen with the Quattor Fabric Management System	Stephen Childs#41/974;Brian A. Coghlan#83/5448	dblp:conf/europar/ChildsC07
+2007	paper	Getting 10 Gb/s from Xen: Safe and Fast Device Access from Unprivileged Domains	Kieran Mansley#52/3886;Greg Law#40/1975;David Riddoch#52/1433;Guido Barzini#64/264;Neil Turton#96/792;Steven Pope#08/6909	dblp:conf/europar/MansleyLRBTP07
+2008	paper	Tools and Techniques for Managing Virtual Machine Images	Håvard K. F. Bjerke#66/5567;Dimitar Shiyachki#96/3524;Andreas Unterkircher#67/2529;Irfan Habib#10/3694	dblp:conf/europar/BjerkeSUH08
+2008	paper	Dynamic on Demand Virtual Clusters in Grid	Mario Leandro Bertogna#20/5606;Eduardo Grosclaude#04/5020;Marcelo R. Naiouf#49/4479;Armando De Giusti#47/4459;Emilio Luque#92/4942	dblp:conf/europar/BertognaGNGL08
+2008	paper	Dynamic Provisioning of Virtual Clusters for Grid Computing	Manuel Rodríguez#85/4679;Daniel Tapiador#59/5912;Javier Fontán#09/59;Eduardo Huedo#15/4102;Rubén S. Montero#96/6060;Ignacio Martín Llorente#m/IMartinLlorente	dblp:conf/europar/RodriguezTFHML08
+2008	paper	Dynamic Resources Management of Virtual Appliances on a Computational Cluster	Alexander A. Moskovsky#99/6441;Artem Y. Pervin#05/5122;Bruce J. Walker#76/850	dblp:conf/europar/MoskovskyPW08
+2008	paper	Complementarity between Virtualization and Single System Image Technologies	Jérôme Gallard#34/4226;Geoffroy Vallée#02/6184;Adrien Lebre#25/6482;Christine Morin#32/3279;Pascal Gallard#29/261;Stephen L. Scott#85/5552	dblp:conf/europar/GallardVLMGS08
+2008	paper	Efficient Shared Memory Message Passing for Inter-VM Communications	François Diakhaté#53/1535;Marc Pérache#96/6801;Raymond Namyst#75/4443;Hervé Jourdren#22/6698	dblp:conf/europar/DiakhatePNJ08
+2008	paper	An Analysis of HPC Benchmarks in Virtual Machine Environments	Anand Tikotekar#20/475;Geoffroy Vallée#02/6184;Thomas J. Naughton#04/1344;Hong Ong#20/4804;Christian Engelmann#71/4514;Stephen L. Scott#85/5552	dblp:conf/europar/TikotekarVNOES08
+2009	paper	SSD-HDD-Hybrid Virtual Disk in Consolidated Environments	Heeseung Jo#08/5113;Youngjin Kwon#94/8239;Hwanju Kim#48/3659;Euiseong Seo#59/4753;Joonwon Lee#29/3723;Seungryoul Maeng#m/SeungRyoulMaeng	dblp:conf/europar/JoKKSLM09
+2009	paper	An Efficient Implementation of GPU Virtualization in High Performance Clusters	José Duato#76/2766;Francisco D. Igual#88/501;Rafael Mayo#272/5869;Antonio J. Peña#91/8239;Enrique S. Quintana-Ortí#27/786;Federico Silla#75/3178	dblp:conf/europar/DuatoIMPQS09
+2009	paper	MyriXen: Message Passing in Xen Virtual Machines over Myrinet and Ethernet	Anastassios Nanos#98/1941;Nectarios Koziris#24/4627	dblp:conf/europar/NanosK09
+2009	paper	Virtage: Server Virtualization with Hardware Transparency	Hitoshi Ueno#89/2658;Satomi Hasegawa#60/3353;Tomohide Hasegawa#03/8240	dblp:conf/europar/UenoHH09
+2009	paper	Scalable Repositories for Virtual Clusters	Paolo Anedda#90/4883;Simone Leo#45/7806;Massimo Gaggero#60/6566;Gianluigi Zanetti#20/6934	dblp:conf/europar/AneddaLGZ09
+2009	paper	Dynamic Virtual Cluster Reconfiguration for Efficient IaaS Provisioning	Vittorio Manetti#89/5212;Pasquale Di Gennaro#88/4199;Roberto Bifulco#81/8239;Roberto Canonico#84/6572;Giorgio Ventre#04/1480	dblp:conf/europar/ManettiGBCV09
+2009	paper	Performance Measurement of a Private Cloud in the OpenCirrusTM Testbed	Christian Baun#08/7059;Marcel Kunze#31/5236	dblp:conf/europar/BaunK09
+2009	paper	Providing Grid Services Based on Virtualization and Cloud Technologies	Javier López Cacheiro#80/7973;Carlos Fernández#25/1160;Esteban Freire#88/8239;Sergio Díaz#33/2458;Álvaro Simón#124/1895	dblp:conf/europar/CacheiroFFDS09
+2009	paper	Real-Time Issues in Live Migration of Virtual Machines	Fabio Checconi#30/6992;Tommaso Cucinotta#99/1224;Manuel Stein#85/8239	dblp:conf/europar/ChecconiCS09
+2010	paper	The Effect of Multi-core on HPC Applications in Virtualized Systems	Jaeung Han#50/9894;Jeongseob Ahn#02/9118;Changdae Kim#26/9796-1;Youngjin Kwon#94/8239;Young-ri Choi#04/6643;Jaehyuk Huh#83/5240	dblp:conf/europar/HanAKKCH10
+2010	paper	Proposal of Virtual Network Configuration Acquisition Function for Data Center Operations and Management System	Hideki Okita#09/9895;Masahiro Yoshizawa#64/9894;Keitaro Uehara#88/5551;Kazuhiko Mizuno#98/9894;Toshiaki Tarui#89/4722;Ken Naono#90/1497	dblp:conf/europar/OkitaYUMTN10
+2010	paper	Security and Performance Trade-off in PerfCloud	Valentina Casola#30/5893;Antonio Cuomo#94/9894;Massimiliano Rak#90/6488;Umberto Villano#57/3247	dblp:conf/europar/CasolaCRV10
+2010	paper	A Distributed and Collaborative Dynamic Load Balancer for Virtual Machine	Jonathan Rouzaud-Cornabas#75/8077	dblp:conf/europar/Rouzaud-Cornabas10
+2010	paper	Towards GPGPU Assisted Computing in Virtualized Environments	Thilo Schmitt#54/9894;Alexander Weggerle#45/9894;Christian Himpel#62/9894;Peter Schulthess#s/PeterSchulthess	dblp:conf/europar/SchmittWHS10
+2010	paper	Providing Performance Guarantees to Virtual Machines Using Real-Time Scheduling	Tommaso Cucinotta#99/1224;Dhaval Giani#82/9894;Dario Faggioli#61/7013;Fabio Checconi#30/6992	dblp:conf/europar/CucinottaGFC10
+2010	paper	Exploring I/O Virtualization Data Paths for MPI Applications in a Cluster of VMs: A Networking Perspective	Anastassios Nanos#98/1941;Georgios I. Goumas#74/3246;Nectarios Koziris#24/4627	dblp:conf/europar/NanosGK10
+2010	paper	Building an Operator CDN the Virtual Way	Hareesh Puthalath#84/9894;Karl-Åke Persson#17/9895;Bob Melander#19/2941;Johan Kölhi#20/9895;Victor Souza#04/1817;Stefan Hellkvist#48/9894;Jan-Erik Mångs#78/277	dblp:conf/europar/PuthalathPMKSHM10
+2010	paper	A Survey Analysis of Memory Elasticity Techniques	Artur Baruchi#78/9894;Edson T. Midorikawa#31/2602	dblp:conf/europar/BaruchiM10
+2010	paper	Vista s: Towards Behavioural Cloud Control	Alan Wood#69/4141;Yining Zhao#13/9895	dblp:conf/europar/WoodZ10
+2011	paper	Group-Based Memory Deduplication for Virtualized Clouds	Sangwook Kim#41/5288;Hwanju Kim#48/3659;Joonwon Lee#29/3723	dblp:conf/europar/KimKL11
+2011	paper	A Smart HPC Interconnect for Clusters of Virtual Machines	Anastassios Nanos#98/1941;Nikos Nikoleris#12/10332;Stratos Psomadakis#11/11145;Elisavet Kozyri#67/11144;Nectarios Koziris#24/4627	dblp:conf/europar/NanosNPKK11
+2011	paper	Coexisting Scheduling Policies Boosting I/O Virtual Machines	Dimitris Aragiorgis#88/11144;Anastassios Nanos#98/1941;Nectarios Koziris#24/4627	dblp:conf/europar/AragiorgisNK11
+2011	paper	PIGA-Virt: An Advanced Distributed MAC Protection of Virtual Systems	Jérémy Briffaut#82/4940;E. Lefebvre#07/4190;Jonathan Rouzaud-Cornabas#75/8077;Christian Toinard#85/1349	dblp:conf/europar/BriffautLRT11
+2011	paper	An Economic Approach for Application QoS Management in Clouds	Stefania Costache#c/StefaniaCostache-2;Nikos Parlavantzas#73/5412;Christine Morin#32/3279;Samuel Kortas#08/1464	dblp:conf/europar/CostachePMK11
+2011	paper	Evaluation of the HPC Challenge Benchmarks in Virtualized Environments	Piotr Luszczek#90/4175;Eric Meek#65/11144;Shirley Moore#21/4661;Daniel Terpstra#60/1349;Vincent M. Weaver#78/351;Jack J. Dongarra#d/JackDongarra	dblp:conf/europar/LuszczekMMTWD11
+2011	paper	DISCOVERY, Beyond the Clouds - DIStributed and COoperative Framework to Manage Virtual EnviRonments autonomicallY: A Prospective Study	Adrien Lebre#25/6482;Paolo Anedda#90/4883;Massimo Gaggero#60/6566;Flavien Quesnel#12/9378	dblp:conf/europar/LebreAGQ11
+2011	paper	Cooperative Dynamic Scheduling of Virtual Machines in Distributed Systems	Flavien Quesnel#12/9378;Adrien Lebre#25/6482	dblp:conf/europar/QuesnelL11
+2011	paper	Large-Scale DNA Sequence Analysis in the Cloud: A Stream-Based Approach	Romeo Kienzler#50/8354;Rémy Bruggmann#70/11144;Anand Ranganathan#73/6323;Nesime Tatbul#t/NesimeTatbul	dblp:conf/europar/KienzlerBRT11
+2012	paper	Pre-Copy and Post-Copy VM Live Migration for Memory Intensive Applications	Aidan Shribman#125/8655;Benoit Hudzia#29/1049	dblp:conf/europar/ShribmanH12
+2012	paper	Xen2MX: Towards High-Performance Communication in the Cloud	Anastassios Nanos#98/1941;Nectarios Koziris#24/4627	dblp:conf/europar/NanosK12
+2012	paper	Themis: Energy Efficient Management of Workloads in Virtualized Data Centers	Gaurav Dhiman#91/5732-1;Vasileios Kontorinis#61/7846;Raid Zuhair Ayoub#91/7550;Liuyi Eric Zhang#117/0566;Chris Sadler#49/6550;Dean M. Tullsen#t/DeanMTullsen;Tajana Simunic Rosing#s/TajanaSimunic	dblp:conf/europar/DhimanKAZSTR12
+2012	paper	Runtime Virtual Machine Recontextualization for Clouds	Django Armstrong#71/7582;Daniel Espling#121/5674;Johan Tordsson#03/2542;Karim Djemame#31/587;Erik Elmroth#36/2690	dblp:conf/europar/ArmstrongETDE12
+2012	paper	GaaS: Customized Grids in the Clouds	Giovanni Battista Barone#01/6987;Roberto Bifulco#81/8239;Vania Boccia#54/6655;Davide Bottalico#48/10436;Roberto Canonico#84/6572;Luisa Carracciuolo#72/4034	dblp:conf/europar/BaroneBBBCC12
+2013	paper	Maximizing performance with cloud-virtualized dataflow engine co-processors (abstract only)	Jacob Bower#167/0124	dblp:conf/sc/Bower13
+2013	paper	Integration of high-performance computing into a VCL cloud	Patrick Dreher#07/9049;Mladen A. Vouk#v/MladenAVouk	dblp:conf/sc/DreherV13
+2013	paper	The evolution of the ARM architecture towards big data and the data-centre (abstract only)	John Goodacre#18/4702	dblp:conf/sc/Goodacre13
+2013	paper	Flexible storage for HPC clouds with Archipelago and Ceph (abstract only)	Vangelis Koukis#64/5187	dblp:conf/sc/Koukis13
+2013	paper	The benefits and challenges of vHPC and cloud computing (abstract only)	Josh Simons#63/4801	dblp:conf/sc/Simons13
+2014	paper	Migration Techniques in HPC Environments	Simon Pickartz#121/3998;Ramy Gad#150/6394;Stefan Lankes#57/4163;Lars Nagel#83/3616;Tim Süß#98/6396;André Brinkmann#84/2504;Stephan Krempel#45/1373	dblp:conf/europar/PickartzGLNSBK14
+2014	paper	Planning Live-Migrations to Prepare Servers for Maintenance	Vincent Kherbache#155/4977;Eric Madelaine#13/794;Fabien Hermenier#90/4591	dblp:conf/europar/KherbacheMH14
+2014	paper	Virtual Cluster Deployment with Dynamically Detachable Remote Shared Storage	Yusuke Tanimura#12/5779;Takahiro Hamanishi#148/6850	dblp:conf/europar/TanimuraH14
+2014	paper	Hecatonchire: Towards Multi-host Virtual Machines by Server Disaggregation	Petter Svärd#26/8331;Benoit Hudzia#29/1049;Johan Tordsson#03/2542;Erik Elmroth#36/2690	dblp:conf/europar/SvardHTE14
+2015	paper	A Simplified TDP with Large Tables	Yu Zhang#50/671	dblp:conf/europar/Zhang15
+2015	paper	GPGPU Virtualisation with Multi-API Support Using Containers	John Walsh#62/3742-1;Jonathan Dukes#23/6783	dblp:conf/europar/WalshD15
+2015	paper	Performance Evaluation of Containers for HPC	Cristian Ruiz#146/6461;Emmanuel Jeanvoine#79/3960;Lucas Nussbaum#10/4736	dblp:conf/europar/RuizJN15
+2015	paper	The Virtual Puppet Master: Adaptive Streaming on Top of an SDN-Enabled Virtual Infrastructure	Roberto Canonico#84/6572;Enrico De Maio#173/0631;Pasquale Di Rienzo#173/0664;Simon Pietro Romano#02/4507	dblp:conf/europar/CanonicoMRR15
+2016	paper	Accelerating Application Migration in HPC	Ramy Gad#150/6394;Simon Pickartz#121/3998;Tim Süß#98/6396;Lars Nagel#83/3616;Stefan Lankes#57/4163;André Brinkmann#84/2504	dblp:conf/supercomputer/GadPSNLB16
+2016	paper	Migrating LinuX Containers Using CRIU	Simon Pickartz#121/3998;Niklas Eiling#187/0792;Stefan Lankes#57/4163;Lukas Razik#177/0191;Antonello Monti#37/1235	dblp:conf/supercomputer/PickartzELRM16
+2016	paper	Providing Security in Container-Based HPC Runtime Environments	Holger Gantikow#125/4414;Christoph Reich#58/64;Martin Knahl#40/2432;Nathan L. Clarke#77/1987	dblp:conf/supercomputer/GantikowRKC16
+2017	paper	A Survey of Fast Packet I/O Technologies for Network Function Virtualization	Giuseppe Lettieri#27/4222;Vincenzo Maffione#139/1694;Luigi Rizzo#27/3297	dblp:conf/supercomputer/LettieriMR17
+2017	paper	Machine Learning Using Virtualized GPUs in Cloud Environments	Uday Kurkure#44/4320;Hari Sivaraman#84/92;Lan Vu#117/8214	dblp:conf/supercomputer/KurkureSV17
+2017	paper	A Locality-Aware Communication Layer for Virtualized Clusters	Simon Pickartz#121/3998;Jonas Baude#207/2229;Stefan Lankes#57/4163;Antonello Monti#37/1235	dblp:conf/supercomputer/PickartzBLM17
+2017	paper	YASMIN: Efficient Intra-node Communication Using Generic Sockets	Michalis Rozis#207/2260;Stefanos Gerangelos#53/11254;Nectarios Koziris#24/4627	dblp:conf/supercomputer/RozisGK17
+2017	paper	Dynamic Paging Method Switching - An Implementation for KVM	Yu Zhang#50/671;Peter Tröger#66/4583;Matthias Werner#05/996-1	dblp:conf/supercomputer/ZhangTW17
+2017	paper	Aggregating and Managing Memory Across Computing Nodes in Cloud Environments	Luis A. Garrido#207/2253;Paul M. Carpenter#51/7182	dblp:conf/supercomputer/GarridoC17
+2018	paper	utmem: Towards Memory Elasticity in Cloud Workloads	Aimilios Tsalapatis#234/3993;Stefanos Gerangelos#53/11254;Stratos Psomadakis#11/11145;Konstantinos Papazafeiropoulos#203/0845;Nectarios Koziris#24/4627	dblp:conf/supercomputer/TsalapatisGPPK18
+2018	paper	Efficient Live Migration of Linux Containers	Radostin Stoyanov#234/4002;Martin J. Kollingbaum#40/6032	dblp:conf/supercomputer/StoyanovK18
+2019	paper	On the Use of Kernel Bypass Mechanisms for High-Performance Inter-container Communications	Gabriele Ara#254/7777;Luca Abeni#21/3170;Tommaso Cucinotta#99/1224;Carlo Vitucci#201/2772	dblp:conf/supercomputer/AraACV19
+2019	paper	Continuous-Action Reinforcement Learning for Memory Allocation in Virtualized Servers	Luis A. Garrido#207/2253;Rajiv Nishtala#137/2967;Paul M. Carpenter#51/7182	dblp:conf/supercomputer/GarridoNC19
+2019	paper	Container Orchestration on HPC Clusters	Marco Enrico Piras#210/9355;Luca Pireddu#65/6713;Marco Moro#89/9626;Gianluigi Zanetti#20/6934	dblp:conf/supercomputer/PirasPMZ19
+2019	paper	Data Pallets: Containerizing Storage for Reproducibility and Traceability	Jay F. Lofstead#34/6823;Joshua Baker#230/3890;Andrew Younge#230/3826	dblp:conf/supercomputer/LofsteadBY19
+2019	paper	Sarus: Highly Scalable Docker Containers for HPC Systems	Lucas Benedicic#117/4660;Felipe A. Cruz#71/6558;Alberto Madonna#199/2247;Kean Mariotti#199/2317	dblp:conf/supercomputer/BenedicicCMM19
+2019	paper	Singularity GPU Containers Execution on HPC Cluster	Giuseppa Muscianisi#254/7749;Giuseppe Fiameni#96/10002;Abdulrahman Azab#24/7558	dblp:conf/supercomputer/MuscianisiFA19
+2019	paper	A Multitenant Container Platform with OKD, Harbor Registry and ELK	Jarle Bjørgeengen#145/1941	dblp:conf/supercomputer/Bjorgeengen19
+2019	paper	Enabling GPU-Enhanced Computer Vision and Machine Learning Research Using Containers	Martial Michel#53/6274;Nicholas Burnett#254/7806	dblp:conf/supercomputer/MichelB19
+2020	paper	Service Function Chaining Based on Segment Routing Using P4 and SR-IOV (P4-SFC)	Andreas Stockmayer#193/2292;Stephan Hinselmann#276/6328;Marco Häberle#239/5155;Michael Menth#80/2984	dblp:conf/supercomputer/StockmayerHHM20
+2020	paper	Seamlessly Managing HPC Workloads Through Kubernetes	Sergio López-Huguet#239/8957;J. Damian Segrelles Quilis#122/4305;Marek Kasztelnik#37/3171;Marian Bubak#88/363;Ignacio Blanquer#05/918	dblp:conf/supercomputer/Lopez-HuguetQKB20
+2020	paper	Interference-Aware Orchestration in Kubernetes	Achilleas Tzenetopoulos#276/6308;Dimosthenis Masouros#203/5625;Sotirios Xydis#19/1327;Dimitrios Soudris#s/DimitriosSoudris	dblp:conf/supercomputer/TzenetopoulosMX20
+2020	paper	RustyHermit: A Scalable, Rust-Based Virtual Execution Environment	Stefan Lankes#57/4163;Jonathan Klimt#218/1226;Jens Breitbart#39/7436;Simon Pickartz#121/3998	dblp:conf/supercomputer/LankesKBP20
+2020	paper	Rootless Containers with Podman for HPC	Holger Gantikow#125/4414;Steffen Walter#00/8155-3;Christoph Reich#58/64	dblp:conf/supercomputer/Gantikow0R20
+2020	paper	Bioinformatics Application with Kubeflow for Batch Processing in Clouds	David Yu Yuan#276/6333;Tony Wildish#20/9927	dblp:conf/supercomputer/YuanW20
+2020	paper	Converging HPC, Big Data and Cloud Technologies for Precision Agriculture Data Analytics on Supercomputers	Yiannis Georgiou#09/306-2;Naweiluo Zhou#185/7531;Li Zhong#70/3488-8;Dennis Hoppe#48/10440;Marcin Pospieszny#40/10953;Nikela Papadopoulou#170/2193;Kostis Nikas#276/6311;Orestis Lagkas Nikolos#253/1263;Pavlos Kranas#117/8083;Sophia Karagiorgou#83/7569;Eric Pascolo#151/8310;Michael Mercier#157/3856;Pedro Velho#05/2623	dblp:conf/supercomputer/GeorgiouZZHPPNN20
+2021	paper	A Scalable Cloud Deployment Architecture for High-Performance Real-Time Online Applications	Sezar Jarrous-Holtrup#306/4766;Folker Schamel#157/7790;Kerstin Hofer#306/4840;Sergei Gorlatch#84/5223	dblp:conf/supercomputer/Jarrous-Holtrup21
+2021	paper	Leveraging HW Approximation for Exploiting Performance-Energy Trade-offs Within the Edge-Cloud Computing Continuum	Argyris Kokkinis#306/4770;Aggelos Ferikoglou#286/6925;Dimitrios Danopoulos#227/8660;Dimosthenis Masouros#203/5625;Kostas Siozios#s/KSiozios	dblp:conf/supercomputer/KokkinisFDMS21
+2021	paper	Datashim and Its Applications in Bioinformatics	Yiannis Gkoufas#46/10071;David Yu Yuan#276/6333;Christian Pinto#79/8360;Panos K. Koutsovasilis#179/7947;Srikumar Venugopal#00/4394	dblp:conf/supercomputer/GkoufasYPKV21
+2021	paper	FaaS and Curious: Performance Implications of Serverless Functions on Edge Computing Platforms	Achilleas Tzenetopoulos#276/6308;Evangelos Apostolakis#306/4873;Aphrodite Tzomaka#306/4732;Christos Papakostopoulos#306/4630;Konstantinos Stavrakakis#306/4677;Manolis Katsaragakis#241/0910;Ioannis Oroutzoglou#266/2495;Dimosthenis Masouros#203/5625;Sotirios Xydis#19/1327;Dimitrios Soudris#s/DimitriosSoudris	dblp:conf/supercomputer/TzenetopoulosAT21
+2021	paper	Differentiated Performance in NoSQL Database Access for Hybrid Cloud-HPC Workloads	Remo Andreoli#293/6232;Tommaso Cucinotta#99/1224	dblp:conf/supercomputer/AndreoliC21
+2022	paper	Virtual Clusters: Isolated, Containerized HPC Environments in Kubernetes	George Zervas#86/4806;Antony Chazapis#30/3667;Yannis Sfakianakis#152/3948;Christos Kozanitis#98/874;Angelos Bilas#96/4578	dblp:conf/supercomputer/ZervasCSKB22
+2022	paper	Analyzing Unikernel Support for HPC: Experimental Study of OpenMP	Pierre Jacquot#337/0634;Pierre Olivier#97/9808;Christian Perez#337/0829;Abdulrahman Azab#24/7558	dblp:conf/supercomputer/JacquotOPA22
+2022	paper	On the Use of Linux Real-Time Features for RAN Packet Processing in Cloud Environments	Luca Abeni#21/3170;Tommaso Cucinotta#99/1224;Balázs Pinczel#150/7845;Péter Mátray#60/5854;Murali Krishna Srinivasan#337/0775;Tobias Lindquist#337/0627	dblp:conf/supercomputer/AbeniCPMSL22
+2022	paper	eBPF-based Extensible Paravirtualization	Luigi Leonardi#337/0683;Giuseppe Lettieri#27/4222;Giacomo Pellicci#337/0660	dblp:conf/supercomputer/LeonardiLP22
+2023	paper	Improving Live Migration Efficiency in QEMU: A Paravirtualized Approach	Filippo Storniolo#355/2098;Luigi Leonardi#337/0683;Giuseppe Lettieri#27/4222	dblp:conf/supercomputer/StornioloLL23
+2023	paper	Performance Losses with Virtualization: Comparing Bare Metal to VMs and Containers	Jonatan Baumgartner#355/2884;Christophe Lillo#355/2931;Sébastien Rumley#71/1891	dblp:conf/supercomputer/BaumgartnerLR23
+2023	paper	Real-Time Unikernels: A First Look	Luca Abeni#21/3170	dblp:conf/supercomputer/Abeni23
+2023	paper	Accelerating Scientific Applications with the Quantum Edge: A Drug Design Use Case	Vincenzo De Maio#167/7912;Ivona Brandic#71/2136	dblp:conf/supercomputer/MaioB23
+2023	paper	Event-Driven Chaos Testing for Containerized Applications	Fotis Nikolaidis#224/1512;Antony Chazapis#30/3667;Manolis Marazakis#90/3704;Angelos Bilas#96/4578	dblp:conf/supercomputer/NikolaidisCMB23
+2024	paper	An Investigation of the Linux Virtual Networking Latencies	Luca Abeni#21/3170;Harald Gustafsson#00/3518;Fredrik Svensson#20/898;Tommaso Cucinotta#99/1224	dblp:conf/europar/AbeniGSC24
+2024	paper	Performance Implications of SEV Virtual Machine Live Migration	Jian-Lin Li#15/131;Shih-Wei Li#184/8320	dblp:conf/europar/LiL24
+2024	paper	Boosting Serverless Computing: A Survey on Architecture Designs and Accelerator Support for Serverless Platforms	Valerio Besozzi#340/4182;Patrizio Dazzi#d/PatrizioDazzi	dblp:conf/europar/BesozziD24
+2024	paper	LLMs for Virtualized Networking Infrastructures: An Industrial Report	Luigi Pannocchi#202/7696;Sourav Lahiri#333/8545;Silvia Fichera#170/4083;Antonino Artale#262/0615;Tommaso Cucinotta#99/1224	dblp:conf/europar/PannocchiLFAC24
+2024	paper	Towards Using Partitioned GPU Virtual Functions for Mixture of Experts	Vignesh Chander#407/4717;Tony Yi#407/4733;Jerry Jiang#185/4257;Vamsi Alla#383/4205	dblp:conf/europar/ChanderYJA24

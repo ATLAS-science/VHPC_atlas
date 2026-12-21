@@ -1,0 +1,9 @@
+# VHPC 2012 (7th VHPC), held with Euro-Par 2012
+# source: dblp (conf/europar) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Pre-Copy and Post-Copy VM Live Migration for Memory Intensive Applications | Aidan Shribman {Aidan Shribman Dblpbcfxigff}; Benoit Hudzia {Benoit Hudzia Dblpcjxbaej}
+Xen2MX: Towards High-Performance Communication in the Cloud | Anastassios Nanos {Anastassios Nanos Dblpjixbjeb}; Nectarios Koziris {Nectarios Koziris Dblpcexegch}
+Themis: Energy Efficient Management of Workloads in Virtualized Data Centers | Gaurav Dhiman {Gaurav Dhiman Dblpjbxfhdcyb}; Vasileios Kontorinis {Vasileios Kontorinis Dblpgbxhieg}; Raid Zuhair Ayoub {Raid Zuhair Ayoub Dblpjbxhffa}; Liuyi Eric Zhang {Liuyi Eric Zhang Dblpbbhxafgg}; Chris Sadler {Chris Sadler Dblpejxgffa}; Dean M. Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}; Tajana Simunic Rosing {Tajana Simunic Rosing Dblpsxtajanasimunic}
+Runtime Virtual Machine Recontextualization for Clouds | Django Armstrong {Django Armstrong Dblphbxhfic}; Daniel Espling {Daniel Espling Dblpbcbxfghe}; Johan Tordsson {Johan Tordsson Dblpadxcfec}; Karim Djemame {Karim Djemame Dblpdbxfih}; Erik Elmroth {Erik Elmroth Dblpdgxcgja}
+GaaS: Customized Grids in the Clouds | Giovanni Battista Barone {Giovanni Battista Barone Dblpabxgjih}; Roberto Bifulco {Roberto Bifulco Dblpibxicdj}; Vania Boccia {Vania Boccia Dblpfexggff}; Davide Bottalico {Davide Bottalico Dblpeixbaedg}; Roberto Canonico {Roberto Canonico Dblpiexgfhc}; Luisa Carracciuolo {Luisa Carracciuolo Dblphcxeade}

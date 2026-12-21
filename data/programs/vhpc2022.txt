@@ -1,0 +1,8 @@
+# VHPC 2022 (17th VHPC), held with ISC 2022
+# source: dblp (conf/supercomputer) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Virtual Clusters: Isolated, Containerized HPC Environments in Kubernetes | George Zervas {George Zervas Dblpigxeiag}; Antony Chazapis {Antony Chazapis Dblpdaxdggh}; Yannis Sfakianakis {Yannis Sfakianakis Dblpbfcxdjei}; Christos Kozanitis {Christos Kozanitis Dblpjixihe}; Angelos Bilas {Angelos Bilas Dblpjgxefhi}
+Analyzing Unikernel Support for HPC: Experimental Study of OpenMP | Pierre Jacquot {Pierre Jacquot Dblpddhxagde}; Pierre Olivier {Pierre Olivier Dblpjhxjiai}; Christian Perez {Christian Perez Dblpddhxaicj}; Abdulrahman Azab {Abdulrahman Azab Dblpcexhffi}
+On the Use of Linux Real-Time Features for RAN Packet Processing in Cloud Environments | Luca Abeni {Luca Abeni Dblpcbxdbha}; Tommaso Cucinotta {Tommaso Cucinotta Dblpjjxbcce}; Balázs Pinczel {Balázs Pinczel Dblpbfaxhief}; Péter Mátray {Péter Mátray Dblpgaxfife}; Murali Krishna Srinivasan {Murali Krishna Srinivasan Dblpddhxahhf}; Tobias Lindquist {Tobias Lindquist Dblpddhxagch}
+eBPF-based Extensible Paravirtualization | Luigi Leonardi {Luigi Leonardi Dblpddhxagid}; Giuseppe Lettieri {Giuseppe Lettieri Dblpchxeccc}; Giacomo Pellicci {Giacomo Pellicci Dblpddhxagga}

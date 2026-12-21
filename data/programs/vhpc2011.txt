@@ -1,0 +1,13 @@
+# VHPC 2011 (6th VHPC), held with Euro-Par 2011
+# source: dblp (conf/europar) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Group-Based Memory Deduplication for Virtualized Clouds | Sangwook Kim {Sangwook Kim Dblpebxfcii}; Hwanju Kim {Hwanju Kim Dblpeixdgfj}; Joonwon Lee {Joonwon Lee Dblpcjxdhcd}
+A Smart HPC Interconnect for Clusters of Virtual Machines | Anastassios Nanos {Anastassios Nanos Dblpjixbjeb}; Nikos Nikoleris {Nikos Nikoleris Dblpbcxbaddc}; Stratos Psomadakis {Stratos Psomadakis Dblpbbxbbbef}; Elisavet Kozyri {Elisavet Kozyri Dblpghxbbbee}; Nectarios Koziris {Nectarios Koziris Dblpcexegch}
+Coexisting Scheduling Policies Boosting I/O Virtual Machines | Dimitris Aragiorgis {Dimitris Aragiorgis Dblpiixbbbee}; Anastassios Nanos {Anastassios Nanos Dblpjixbjeb}; Nectarios Koziris {Nectarios Koziris Dblpcexegch}
+PIGA-Virt: An Advanced Distributed MAC Protection of Virtual Systems | Jérémy Briffaut {Jérémy Briffaut Dblpicxejea}; E. Lefebvre {E. Lefebvre Dblpahxebja}; Jonathan Rouzaud-Cornabas {Jonathan Rouzaud-Cornabas Dblphfxiahh}; Christian Toinard {Christian Toinard Dblpifxbdej}
+An Economic Approach for Application QoS Management in Clouds | Stefania Costache {Stefania Costache Dblpcxstefaniacostacheyc}; Nikos Parlavantzas {Nikos Parlavantzas Dblphdxfebc}; Christine Morin {Christine Morin Dblpdcxdchj}; Samuel Kortas {Samuel Kortas Dblpaixbege}
+Evaluation of the HPC Challenge Benchmarks in Virtualized Environments | Piotr Luszczek {Piotr Luszczek Dblpjaxebhf}; Eric Meek {Eric Meek Dblpgfxbbbee}; Shirley Moore {Shirley Moore Dblpcbxeggb}; Daniel Terpstra {Daniel Terpstra Dblpgaxbdej}; Vincent M. Weaver {Vincent M. Weaver Dblphixdfb}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+DISCOVERY, Beyond the Clouds - DIStributed and COoperative Framework to Manage Virtual EnviRonments autonomicallY: A Prospective Study | Adrien Lebre {Adrien Lebre Dblpcfxgeic}; Paolo Anedda {Paolo Anedda Dblpjaxeiid}; Massimo Gaggero {Massimo Gaggero Dblpgaxgfgg}; Flavien Quesnel {Flavien Quesnel Dblpbcxjdhi}
+Cooperative Dynamic Scheduling of Virtual Machines in Distributed Systems | Flavien Quesnel {Flavien Quesnel Dblpbcxjdhi}; Adrien Lebre {Adrien Lebre Dblpcfxgeic}
+Large-Scale DNA Sequence Analysis in the Cloud: A Stream-Based Approach | Romeo Kienzler {Romeo Kienzler Dblpfaxidfe}; Rémy Bruggmann {Rémy Bruggmann Dblphaxbbbee}; Anand Ranganathan {Anand Ranganathan Dblphdxgdcd}; Nesime Tatbul {Nesime Tatbul Dblptxnesimetatbul}

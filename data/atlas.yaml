@@ -1,0 +1,21 @@
+# Settings of the VHPC atlas. Read by tools/build_atlas.py.
+id: vhpc
+short: "VHPC"
+name: "Workshop on Virtualization in High-Performance Cloud Computing"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/VHPC_atlas
+site: https://zebozebo702.github.io/VHPC_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at VHPC, the Workshop on Virtualization in High-Performance Cloud Computing:
+  a workshop on virtual machines and containers for supercomputing and cloud computing. It began in 2006 with Euro-Par in Dresden, met with Euro-Par until 2012, with SC in 2013, again with Euro-Par in 2014 and 2015, with ISC from 2016 to 2023, and with Euro-Par again in 2024.
+  It met with bigger conferences, but it has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of the first VHPC (Euro-Par 2006) and of 2025, the keynotes of most years, and the session chairs.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

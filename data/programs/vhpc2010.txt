@@ -1,0 +1,14 @@
+# VHPC 2010 (5th VHPC), held with Euro-Par 2010
+# source: dblp (conf/europar) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+The Effect of Multi-core on HPC Applications in Virtualized Systems | Jaeung Han {Jaeung Han Dblpfaxjije}; Jeongseob Ahn {Jeongseob Ahn Dblpacxjbbi}; Changdae Kim {Changdae Kim Dblpcgxjhjgyb}; Youngjin Kwon {Youngjin Kwon Dblpjexicdj}; Young-ri Choi {Young-ri Choi Dblpaexgged}; Jaehyuk Huh {Jaehyuk Huh Dblpidxfcea}
+Proposal of Virtual Network Configuration Acquisition Function for Data Center Operations and Management System | Hideki Okita {Hideki Okita Dblpajxjijf}; Masahiro Yoshizawa {Masahiro Yoshizawa Dblpgexjije}; Keitaro Uehara {Keitaro Uehara Dblpiixfffb}; Kazuhiko Mizuno {Kazuhiko Mizuno Dblpjixjije}; Toshiaki Tarui {Toshiaki Tarui Dblpijxehcc}; Ken Naono {Ken Naono Dblpjaxbejh}
+Security and Performance Trade-off in PerfCloud | Valentina Casola {Valentina Casola Dblpdaxfijd}; Antonio Cuomo {Antonio Cuomo Dblpjexjije}; Massimiliano Rak {Massimiliano Rak Dblpjaxgeii}; Umberto Villano {Umberto Villano Dblpfhxdceh}
+A Distributed and Collaborative Dynamic Load Balancer for Virtual Machine | Jonathan Rouzaud-Cornabas {Jonathan Rouzaud-Cornabas Dblphfxiahh}
+Towards GPGPU Assisted Computing in Virtualized Environments | Thilo Schmitt {Thilo Schmitt Dblpfexjije}; Alexander Weggerle {Alexander Weggerle Dblpefxjije}; Christian Himpel {Christian Himpel Dblpgcxjije}; Peter Schulthess {Peter Schulthess Dblpsxpeterschulthess}
+Providing Performance Guarantees to Virtual Machines Using Real-Time Scheduling | Tommaso Cucinotta {Tommaso Cucinotta Dblpjjxbcce}; Dhaval Giani {Dhaval Giani Dblpicxjije}; Dario Faggioli {Dario Faggioli Dblpgbxhabd}; Fabio Checconi {Fabio Checconi Dblpdaxgjjc}
+Exploring I/O Virtualization Data Paths for MPI Applications in a Cluster of VMs: A Networking Perspective | Anastassios Nanos {Anastassios Nanos Dblpjixbjeb}; Georgios I. Goumas {Georgios I. Goumas Dblphexdceg}; Nectarios Koziris {Nectarios Koziris Dblpcexegch}
+Building an Operator CDN the Virtual Way | Hareesh Puthalath {Hareesh Puthalath Dblpiexjije}; Karl-Åke Persson {Karl-Åke Persson Dblpbhxjijf}; Bob Melander {Bob Melander Dblpbjxcjeb}; Johan Kölhi {Johan Kölhi Dblpcaxjijf}; Victor Souza {Victor Souza Dblpaexbibh}; Stefan Hellkvist {Stefan Hellkvist Dblpeixjije}; Jan-Erik Mångs {Jan-Erik Mångs Dblphixchh}
+A Survey Analysis of Memory Elasticity Techniques | Artur Baruchi {Artur Baruchi Dblphixjije}; Edson T. Midorikawa {Edson T. Midorikawa Dblpdbxcgac}
+Vista s: Towards Behavioural Cloud Control | Alan Wood {Alan Wood Dblpgjxebeb}; Yining Zhao {Yining Zhao Dblpbdxjijf}

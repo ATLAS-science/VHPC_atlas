@@ -1,0 +1,13 @@
+# VHPC 2009 (4th VHPC), held with Euro-Par 2009
+# source: dblp (conf/europar) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+SSD-HDD-Hybrid Virtual Disk in Consolidated Environments | Heeseung Jo {Heeseung Jo Dblpaixfbbd}; Youngjin Kwon {Youngjin Kwon Dblpjexicdj}; Hwanju Kim {Hwanju Kim Dblpeixdgfj}; Euiseong Seo {Euiseong Seo Dblpfjxehfd}; Joonwon Lee {Joonwon Lee Dblpcjxdhcd}; Seungryoul Maeng {Seungryoul Maeng Dblpmxseungryoulmaeng}
+An Efficient Implementation of GPU Virtualization in High Performance Clusters | José Duato {José Duato Dblphgxchgg}; Francisco D. Igual {Francisco D. Igual Dblpiixfab}; Rafael Mayo {Rafael Mayo Dblpchcxfigj}; Antonio J. Peña {Antonio J. Peña Dblpjbxicdj}; Enrique S. Quintana-Ortí {Enrique S. Quintana-Ortí Dblpchxhig}; Federico Silla {Federico Silla Dblphfxdbhi}
+MyriXen: Message Passing in Xen Virtual Machines over Myrinet and Ethernet | Anastassios Nanos {Anastassios Nanos Dblpjixbjeb}; Nectarios Koziris {Nectarios Koziris Dblpcexegch}
+Virtage: Server Virtualization with Hardware Transparency | Hitoshi Ueno {Hitoshi Ueno Dblpijxcgfi}; Satomi Hasegawa {Satomi Hasegawa Dblpgaxddfd}; Tomohide Hasegawa {Tomohide Hasegawa Dblpadxicea}
+Scalable Repositories for Virtual Clusters | Paolo Anedda {Paolo Anedda Dblpjaxeiid}; Simone Leo {Simone Leo Dblpefxhiag}; Massimo Gaggero {Massimo Gaggero Dblpgaxgfgg}; Gianluigi Zanetti {Gianluigi Zanetti Dblpcaxgjde}
+Dynamic Virtual Cluster Reconfiguration for Efficient IaaS Provisioning | Vittorio Manetti {Vittorio Manetti Dblpijxfcbc}; Pasquale Di Gennaro {Pasquale Di Gennaro Dblpiixebjj}; Roberto Bifulco {Roberto Bifulco Dblpibxicdj}; Roberto Canonico {Roberto Canonico Dblpiexgfhc}; Giorgio Ventre {Giorgio Ventre Dblpaexbeia}
+Performance Measurement of a Private Cloud in the OpenCirrusTM Testbed | Christian Baun {Christian Baun Dblpaixhafj}; Marcel Kunze {Marcel Kunze Dblpdbxfcdg}
+Providing Grid Services Based on Virtualization and Cloud Technologies | Javier López Cacheiro {Javier López Cacheiro Dblpiaxhjhd}; Carlos Fernández {Carlos Fernández Dblpcfxbbga}; Esteban Freire {Esteban Freire Dblpiixicdj}; Sergio Díaz {Sergio Díaz Dblpddxcefi}; Álvaro Simón {Álvaro Simón Dblpbcexbijf}
+Real-Time Issues in Live Migration of Virtual Machines | Fabio Checconi {Fabio Checconi Dblpdaxgjjc}; Tommaso Cucinotta {Tommaso Cucinotta Dblpjjxbcce}; Manuel Stein {Manuel Stein Dblpifxicdj}

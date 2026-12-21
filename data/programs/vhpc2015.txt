@@ -1,0 +1,8 @@
+# VHPC 2015 (10th VHPC), held with Euro-Par 2015
+# source: dblp (conf/europar) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+A Simplified TDP with Large Tables | Yu Zhang {Yu Zhang Dblpfaxghb}
+GPGPU Virtualisation with Multi-API Support Using Containers | John Walsh {John Walsh Dblpgcxdhecyb}; Jonathan Dukes {Jonathan Dukes Dblpcdxghid}
+Performance Evaluation of Containers for HPC | Cristian Ruiz {Cristian Ruiz Dblpbegxgegb}; Emmanuel Jeanvoine {Emmanuel Jeanvoine Dblphjxdjga}; Lucas Nussbaum {Lucas Nussbaum Dblpbaxehdg}
+The Virtual Puppet Master: Adaptive Streaming on Top of an SDN-Enabled Virtual Infrastructure | Roberto Canonico {Roberto Canonico Dblpiexgfhc}; Enrico De Maio {Enrico De Maio Dblpbhdxagdb}; Pasquale Di Rienzo {Pasquale Di Rienzo Dblpbhdxagge}; Simon Pietro Romano {Simon Pietro Romano Dblpacxefah}

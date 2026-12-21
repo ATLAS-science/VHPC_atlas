@@ -1,0 +1,9 @@
+# VHPC 2013 (8th VHPC), held with SC 2013
+# source: dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Maximizing performance with cloud-virtualized dataflow engine co-processors (abstract only) | Jacob Bower {Jacob Bower Dblpbghxabce}
+Integration of high-performance computing into a VCL cloud | Patrick Dreher {Patrick Dreher Dblpahxjaej}; Mladen A. Vouk {Mladen A. Vouk Dblpvxmladenavouk}
+The evolution of the ARM architecture towards big data and the data-centre (abstract only) | John Goodacre {John Goodacre Dblpbixehac}
+Flexible storage for HPC clouds with Archipelago and Ceph (abstract only) | Vangelis Koukis {Vangelis Koukis Dblpgexfbih}
+The benefits and challenges of vHPC and cloud computing (abstract only) | Josh Simons {Josh Simons Dblpgdxeiab}

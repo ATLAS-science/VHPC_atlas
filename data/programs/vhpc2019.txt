@@ -1,0 +1,12 @@
+# VHPC 2019 (14th VHPC), held with ISC 2019
+# source: dblp (conf/supercomputer) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+On the Use of Kernel Bypass Mechanisms for High-Performance Inter-container Communications | Gabriele Ara {Gabriele Ara Dblpcfexhhhh}; Luca Abeni {Luca Abeni Dblpcbxdbha}; Tommaso Cucinotta {Tommaso Cucinotta Dblpjjxbcce}; Carlo Vitucci {Carlo Vitucci Dblpcabxchhc}
+Continuous-Action Reinforcement Learning for Memory Allocation in Virtualized Servers | Luis A. Garrido {Luis A. Garrido Dblpcahxccfd}; Rajiv Nishtala {Rajiv Nishtala Dblpbdhxcjgh}; Paul M. Carpenter {Paul M. Carpenter Dblpfbxhbic}
+Container Orchestration on HPC Clusters | Marco Enrico Piras {Marco Enrico Piras Dblpcbaxjdff}; Luca Pireddu {Luca Pireddu Dblpgfxghbd}; Marco Moro {Marco Moro Dblpijxjgcg}; Gianluigi Zanetti {Gianluigi Zanetti Dblpcaxgjde}
+Data Pallets: Containerizing Storage for Reproducibility and Traceability | Jay F. Lofstead {Jay F. Lofstead Dblpdexgicd}; Joshua Baker {Joshua Baker Dblpcdaxdija}; Andrew Younge {Andrew Younge Dblpcdaxdicg}
+Sarus: Highly Scalable Docker Containers for HPC Systems | Lucas Benedicic {Lucas Benedicic Dblpbbhxegga}; Felipe A. Cruz {Felipe A. Cruz Dblphbxgffi}; Alberto Madonna {Alberto Madonna Dblpbjjxcceh}; Kean Mariotti {Kean Mariotti Dblpbjjxcdbh}
+Singularity GPU Containers Execution on HPC Cluster | Giuseppa Muscianisi {Giuseppa Muscianisi Dblpcfexhhej}; Giuseppe Fiameni {Giuseppe Fiameni Dblpjgxbaaac}; Abdulrahman Azab {Abdulrahman Azab Dblpcexhffi}
+A Multitenant Container Platform with OKD, Harbor Registry and ELK | Jarle Bjørgeengen {Jarle Bjørgeengen Dblpbefxbjeb}
+Enabling GPU-Enhanced Computer Vision and Machine Learning Research Using Containers | Martial Michel {Martial Michel Dblpfdxgche}; Nicholas Burnett {Nicholas Burnett Dblpcfexhiag}

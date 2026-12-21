@@ -1,0 +1,8 @@
+# VHPC 2014 (9th VHPC), held with Euro-Par 2014
+# source: dblp (conf/europar) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Migration Techniques in HPC Environments | Simon Pickartz {Simon Pickartz Dblpbcbxdjji}; Ramy Gad {Ramy Gad Dblpbfaxgdje}; Stefan Lankes {Stefan Lankes Dblpfhxebgd}; Lars Nagel {Lars Nagel Dblpidxdgbg}; Tim Süß {Tim Süß Dblpjixgdjg}; André Brinkmann {André Brinkmann Dblpiexcfae}; Stephan Krempel {Stephan Krempel Dblpefxbdhd}
+Planning Live-Migrations to Prepare Servers for Maintenance | Vincent Kherbache {Vincent Kherbache Dblpbffxejhh}; Eric Madelaine {Eric Madelaine Dblpbdxhje}; Fabien Hermenier {Fabien Hermenier Dblpjaxefjb}
+Virtual Cluster Deployment with Dynamically Detachable Remote Shared Storage | Yusuke Tanimura {Yusuke Tanimura Dblpbcxfhhj}; Takahiro Hamanishi {Takahiro Hamanishi Dblpbeixgifa}
+Hecatonchire: Towards Multi-host Virtual Machines by Server Disaggregation | Petter Svärd {Petter Svärd Dblpcgxiddb}; Benoit Hudzia {Benoit Hudzia Dblpcjxbaej}; Johan Tordsson {Johan Tordsson Dblpadxcfec}; Erik Elmroth {Erik Elmroth Dblpdgxcgja}
