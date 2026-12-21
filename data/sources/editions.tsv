@@ -1,0 +1,21 @@
+# One row per edition of VHPC. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2006	1	europar	August 2006	Dresden, Germany	
+2	2007	2	europar	August 2007	Rennes, France	https://doi.org/10.1007/978-3-540-78474-6
+3	2008	3	europar	August 2008	Las Palmas de Gran Canaria, Spain	https://doi.org/10.1007/978-3-642-00955-6
+4	2009	4	europar	August 2009	Delft, Netherlands	https://doi.org/10.1007/978-3-642-14122-5
+5	2010	5	europar	August 2010	Ischia, Italy	https://doi.org/10.1007/978-3-642-21878-1
+6	2011	6	europar	August 2011	Bordeaux, France	https://doi.org/10.1007/978-3-642-29740-3
+7	2012	7	europar	August 2012	Rhodes, Greece	https://doi.org/10.1007/978-3-642-36949-0
+8	2013	8	sc	November 2013	Denver, Colorado, USA	https://doi.org/10.1145/2535800
+9	2014	9	europar	August 2014	Porto, Portugal	https://doi.org/10.1007/978-3-319-14313-2
+10	2015	10	europar	August 2015	Vienna, Austria	https://doi.org/10.1007/978-3-319-27308-2
+11	2016	11	isc	June 2016	Frankfurt, Germany	https://doi.org/10.1007/978-3-319-46079-6
+12	2017	12	isc	June 2017	Frankfurt, Germany	https://doi.org/10.1007/978-3-319-67630-2
+13	2018	13	isc	June 2018	Frankfurt, Germany	https://doi.org/10.1007/978-3-030-02465-9
+14	2019	14	isc	June 2019	Frankfurt, Germany	https://doi.org/10.1007/978-3-030-34356-9
+15	2020	15	isc	June 2020	online (ISC 2020, Frankfurt, Germany)	https://doi.org/10.1007/978-3-030-59851-8
+16	2021	16	isc	June 2021	online (ISC 2021, Frankfurt, Germany)	https://doi.org/10.1007/978-3-030-90539-2
+17	2022	17	isc	May 2022	Hamburg, Germany	https://doi.org/10.1007/978-3-031-23220-6
+18	2023	18	isc	May 2023	Hamburg, Germany	https://doi.org/10.1007/978-3-031-40843-4
+19	2024	19	europar	August 2024	Madrid, Spain	https://doi.org/10.1007/978-3-031-90200-0

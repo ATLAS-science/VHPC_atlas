@@ -1,0 +1,33 @@
+# All VHPC workshops. Each was held together with a bigger conference (host): europar = Euro-Par (International European Conference on Parallel and Distributed Computing), sc = SC (International Conference for High Performance Computing, Networking, Storage and Analysis), isc = ISC (ISC High Performance, the International Supercomputing Conference).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (none = held on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2006, dates: "August 2006", place: "Dresden, Germany", web: "", program: "", checked: false, host: europar}   # 1st VHPC
+- {n: 2, year: 2007, dates: "August 2007", place: "Rennes, France", web: "https://doi.org/10.1007/978-3-540-78474-6", program: "vhpc2007.txt", checked: true, host: europar}   # 2nd VHPC
+- {n: 3, year: 2008, dates: "August 2008", place: "Las Palmas de Gran Canaria, Spain", web: "https://doi.org/10.1007/978-3-642-00955-6", program: "vhpc2008.txt", checked: true, host: europar}   # 3rd VHPC
+- {n: 4, year: 2009, dates: "August 2009", place: "Delft, Netherlands", web: "https://doi.org/10.1007/978-3-642-14122-5", program: "vhpc2009.txt", checked: true, host: europar}   # 4th VHPC
+- {n: 5, year: 2010, dates: "August 2010", place: "Ischia, Italy", web: "https://doi.org/10.1007/978-3-642-21878-1", program: "vhpc2010.txt", checked: true, host: europar}   # 5th VHPC
+- {n: 6, year: 2011, dates: "August 2011", place: "Bordeaux, France", web: "https://doi.org/10.1007/978-3-642-29740-3", program: "vhpc2011.txt", checked: true, host: europar}   # 6th VHPC
+- {n: 7, year: 2012, dates: "August 2012", place: "Rhodes, Greece", web: "https://doi.org/10.1007/978-3-642-36949-0", program: "vhpc2012.txt", checked: true, host: europar}   # 7th VHPC
+- {n: 8, year: 2013, dates: "November 2013", place: "Denver, Colorado, USA", web: "https://doi.org/10.1145/2535800", program: "vhpc2013.txt", checked: true, host: sc}   # 8th VHPC
+- {n: 9, year: 2014, dates: "August 2014", place: "Porto, Portugal", web: "https://doi.org/10.1007/978-3-319-14313-2", program: "vhpc2014.txt", checked: true, host: europar}   # 9th VHPC
+- {n: 10, year: 2015, dates: "August 2015", place: "Vienna, Austria", web: "https://doi.org/10.1007/978-3-319-27308-2", program: "vhpc2015.txt", checked: true, host: europar}   # 10th VHPC
+- {n: 11, year: 2016, dates: "June 2016", place: "Frankfurt, Germany", web: "https://doi.org/10.1007/978-3-319-46079-6", program: "vhpc2016.txt", checked: true, host: isc}   # 11th VHPC
+- {n: 12, year: 2017, dates: "June 2017", place: "Frankfurt, Germany", web: "https://doi.org/10.1007/978-3-319-67630-2", program: "vhpc2017.txt", checked: true, host: isc}   # 12th VHPC
+- {n: 13, year: 2018, dates: "June 2018", place: "Frankfurt, Germany", web: "https://doi.org/10.1007/978-3-030-02465-9", program: "vhpc2018.txt", checked: true, host: isc}   # 13th VHPC
+- {n: 14, year: 2019, dates: "June 2019", place: "Frankfurt, Germany", web: "https://doi.org/10.1007/978-3-030-34356-9", program: "vhpc2019.txt", checked: true, host: isc}   # 14th VHPC
+- {n: 15, year: 2020, dates: "June 2020", place: "online (ISC 2020, Frankfurt, Germany)", web: "https://doi.org/10.1007/978-3-030-59851-8", program: "vhpc2020.txt", checked: true, host: isc}   # 15th VHPC
+- {n: 16, year: 2021, dates: "June 2021", place: "online (ISC 2021, Frankfurt, Germany)", web: "https://doi.org/10.1007/978-3-030-90539-2", program: "vhpc2021.txt", checked: true, host: isc}   # 16th VHPC
+- {n: 17, year: 2022, dates: "May 2022", place: "Hamburg, Germany", web: "https://doi.org/10.1007/978-3-031-23220-6", program: "vhpc2022.txt", checked: true, host: isc}   # 17th VHPC
+- {n: 18, year: 2023, dates: "May 2023", place: "Hamburg, Germany", web: "https://doi.org/10.1007/978-3-031-40843-4", program: "vhpc2023.txt", checked: true, host: isc}   # 18th VHPC
+- {n: 19, year: 2024, dates: "August 2024", place: "Madrid, Spain", web: "https://doi.org/10.1007/978-3-031-90200-0", program: "vhpc2024.txt", checked: true, host: europar}   # 19th VHPC

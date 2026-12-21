@@ -1,0 +1,7 @@
+# VHPC 2016 (11th VHPC), held with ISC 2016
+# source: dblp (conf/supercomputer) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Accelerating Application Migration in HPC | Ramy Gad {Ramy Gad Dblpbfaxgdje}; Simon Pickartz {Simon Pickartz Dblpbcbxdjji}; Tim Süß {Tim Süß Dblpjixgdjg}; Lars Nagel {Lars Nagel Dblpidxdgbg}; Stefan Lankes {Stefan Lankes Dblpfhxebgd}; André Brinkmann {André Brinkmann Dblpiexcfae}
+Migrating LinuX Containers Using CRIU | Simon Pickartz {Simon Pickartz Dblpbcbxdjji}; Niklas Eiling {Niklas Eiling Dblpbihxahjc}; Stefan Lankes {Stefan Lankes Dblpfhxebgd}; Lukas Razik {Lukas Razik Dblpbhhxabjb}; Antonello Monti {Antonello Monti Dblpdhxbcdf}
+Providing Security in Container-Based HPC Runtime Environments | Holger Gantikow {Holger Gantikow Dblpbcfxeebe}; Christoph Reich {Christoph Reich Dblpfixge}; Martin Knahl {Martin Knahl Dblpeaxcedc}; Nathan L. Clarke {Nathan L. Clarke Dblphhxbjih}

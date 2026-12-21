@@ -1,0 +1,6 @@
+# VHPC 2018 (13th VHPC), held with ISC 2018
+# source: dblp (conf/supercomputer) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+utmem: Towards Memory Elasticity in Cloud Workloads | Aimilios Tsalapatis {Aimilios Tsalapatis Dblpcdexdjjd}; Stefanos Gerangelos {Stefanos Gerangelos Dblpfdxbbcfe}; Stratos Psomadakis {Stratos Psomadakis Dblpbbxbbbef}; Konstantinos Papazafeiropoulos {Konstantinos Papazafeiropoulos Dblpcadxaief}; Nectarios Koziris {Nectarios Koziris Dblpcexegch}
+Efficient Live Migration of Linux Containers | Radostin Stoyanov {Radostin Stoyanov Dblpcdexeaac}; Martin J. Kollingbaum {Martin J. Kollingbaum Dblpeaxgadc}

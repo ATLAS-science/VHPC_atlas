@@ -1,0 +1,10 @@
+# VHPC 2017 (12th VHPC), held with ISC 2017
+# source: dblp (conf/supercomputer) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+A Survey of Fast Packet I/O Technologies for Network Function Virtualization | Giuseppe Lettieri {Giuseppe Lettieri Dblpchxeccc}; Vincenzo Maffione {Vincenzo Maffione Dblpbdjxbgje}; Luigi Rizzo {Luigi Rizzo Dblpchxdcjh}
+Machine Learning Using Virtualized GPUs in Cloud Environments | Uday Kurkure {Uday Kurkure Dblpeexedca}; Hari Sivaraman {Hari Sivaraman Dblpiexjc}; Lan Vu {Lan Vu Dblpbbhxicbe}
+A Locality-Aware Communication Layer for Virtualized Clusters | Simon Pickartz {Simon Pickartz Dblpbcbxdjji}; Jonas Baude {Jonas Baude Dblpcahxcccj}; Stefan Lankes {Stefan Lankes Dblpfhxebgd}; Antonello Monti {Antonello Monti Dblpdhxbcdf}
+YASMIN: Efficient Intra-node Communication Using Generic Sockets | Michalis Rozis {Michalis Rozis Dblpcahxccga}; Stefanos Gerangelos {Stefanos Gerangelos Dblpfdxbbcfe}; Nectarios Koziris {Nectarios Koziris Dblpcexegch}
+Dynamic Paging Method Switching - An Implementation for KVM | Yu Zhang {Yu Zhang Dblpfaxghb}; Peter Tröger {Peter Tröger Dblpggxefid}; Matthias Werner {Matthias Werner Dblpafxjjgyb}
+Aggregating and Managing Memory Across Computing Nodes in Cloud Environments | Luis A. Garrido {Luis A. Garrido Dblpcahxccfd}; Paul M. Carpenter {Paul M. Carpenter Dblpfbxhbic}
