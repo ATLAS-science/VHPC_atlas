@@ -1,108 +1,108 @@
-edition,year,kind,title,people,session,programme
-2,2007,paper,Virtualization Techniques in Network Emulation Systems,Roberto Canonico; Pasquale Di Gennaro; Vittorio Manetti; Giorgio Ventre,,vhpc2007.txt
-2,2007,paper,SOA Based Control Plane for Virtual Clusters,Paolo Anedda; Simone Manca; Massimo Gaggero; Gianluigi Zanetti,,vhpc2007.txt
-2,2007,paper,Grid Virtual Laboratory Architecture,Eduardo Grosclaude; Francisco López Luro; Mario Leandro Bertogna,,vhpc2007.txt
-2,2007,paper,Information Service of Virtual Machine Pool for Grid Computing,Marcel Kunze; Lizhe Wang,,vhpc2007.txt
-2,2007,paper,Virtual Cluster Management with Xen,Nikhil Bhatia; Jeffrey S. Vetter,,vhpc2007.txt
-2,2007,paper,Deploying and Managing Xen Sites with XSM,Felipe Franciosi; Jean Paulo Orengo; Mauro Storch; Felipe G. Grazziotin; Tiago Ferreto; César A. F. De Rose,,vhpc2007.txt
-2,2007,paper,Xen Management with SmartFrog,Xavier Grehant; Olivier Pernet; Sverre Jarp; Isabelle M. Demeure; Peter Toft,,vhpc2007.txt
-2,2007,paper,Integrating Xen with the Quattor Fabric Management System,Stephen Childs; Brian A. Coghlan,,vhpc2007.txt
-2,2007,paper,Getting 10 Gb/s from Xen: Safe and Fast Device Access from Unprivileged Domains,Kieran Mansley; Greg Law; David Riddoch; Guido Barzini; Neil Turton; Steven Pope,,vhpc2007.txt
-3,2008,paper,Tools and Techniques for Managing Virtual Machine Images,Håvard K. F. Bjerke; Dimitar Shiyachki; Andreas Unterkircher; Irfan Habib,,vhpc2008.txt
-3,2008,paper,Dynamic on Demand Virtual Clusters in Grid,Mario Leandro Bertogna; Eduardo Grosclaude; Marcelo R. Naiouf; Armando De Giusti; Emilio Luque,,vhpc2008.txt
-3,2008,paper,Dynamic Provisioning of Virtual Clusters for Grid Computing,Manuel Rodríguez; Daniel Tapiador; Javier Fontán; Eduardo Huedo; Rubén S. Montero; Ignacio Martín Llorente,,vhpc2008.txt
-3,2008,paper,Dynamic Resources Management of Virtual Appliances on a Computational Cluster,Alexander A. Moskovsky; Artem Y. Pervin; Bruce J. Walker,,vhpc2008.txt
-3,2008,paper,Complementarity between Virtualization and Single System Image Technologies,Jérôme Gallard; Geoffroy Vallée; Adrien Lebre; Christine Morin; Pascal Gallard; Stephen L. Scott,,vhpc2008.txt
-3,2008,paper,Efficient Shared Memory Message Passing for Inter-VM Communications,François Diakhaté; Marc Pérache; Raymond Namyst; Hervé Jourdren,,vhpc2008.txt
-3,2008,paper,An Analysis of HPC Benchmarks in Virtual Machine Environments,Anand Tikotekar; Geoffroy Vallée; Thomas J. Naughton; Hong Ong; Christian Engelmann; Stephen L. Scott,,vhpc2008.txt
-4,2009,paper,SSD-HDD-Hybrid Virtual Disk in Consolidated Environments,Heeseung Jo; Youngjin Kwon; Hwanju Kim; Euiseong Seo; Joonwon Lee; Seungryoul Maeng,,vhpc2009.txt
-4,2009,paper,An Efficient Implementation of GPU Virtualization in High Performance Clusters,José Duato; Francisco D. Igual; Rafael Mayo; Antonio J. Peña; Enrique S. Quintana-Ortí; Federico Silla,,vhpc2009.txt
-4,2009,paper,MyriXen: Message Passing in Xen Virtual Machines over Myrinet and Ethernet,Anastassios Nanos; Nectarios Koziris,,vhpc2009.txt
-4,2009,paper,Virtage: Server Virtualization with Hardware Transparency,Hitoshi Ueno; Satomi Hasegawa; Tomohide Hasegawa,,vhpc2009.txt
-4,2009,paper,Scalable Repositories for Virtual Clusters,Paolo Anedda; Simone Leo; Massimo Gaggero; Gianluigi Zanetti,,vhpc2009.txt
-4,2009,paper,Dynamic Virtual Cluster Reconfiguration for Efficient IaaS Provisioning,Vittorio Manetti; Pasquale Di Gennaro; Roberto Bifulco; Roberto Canonico; Giorgio Ventre,,vhpc2009.txt
-4,2009,paper,Performance Measurement of a Private Cloud in the OpenCirrusTM Testbed,Christian Baun; Marcel Kunze,,vhpc2009.txt
-4,2009,paper,Providing Grid Services Based on Virtualization and Cloud Technologies,Javier López Cacheiro; Carlos Fernández; Esteban Freire; Sergio Díaz; Álvaro Simón,,vhpc2009.txt
-4,2009,paper,Real-Time Issues in Live Migration of Virtual Machines,Fabio Checconi; Tommaso Cucinotta; Manuel Stein,,vhpc2009.txt
-5,2010,paper,The Effect of Multi-core on HPC Applications in Virtualized Systems,Jaeung Han; Jeongseob Ahn; Changdae Kim; Youngjin Kwon; Young-ri Choi; Jaehyuk Huh,,vhpc2010.txt
-5,2010,paper,Proposal of Virtual Network Configuration Acquisition Function for Data Center Operations and Management System,Hideki Okita; Masahiro Yoshizawa; Keitaro Uehara; Kazuhiko Mizuno; Toshiaki Tarui; Ken Naono,,vhpc2010.txt
-5,2010,paper,Security and Performance Trade-off in PerfCloud,Valentina Casola; Antonio Cuomo; Massimiliano Rak; Umberto Villano,,vhpc2010.txt
-5,2010,paper,A Distributed and Collaborative Dynamic Load Balancer for Virtual Machine,Jonathan Rouzaud-Cornabas,,vhpc2010.txt
-5,2010,paper,Towards GPGPU Assisted Computing in Virtualized Environments,Thilo Schmitt; Alexander Weggerle; Christian Himpel; Peter Schulthess,,vhpc2010.txt
-5,2010,paper,Providing Performance Guarantees to Virtual Machines Using Real-Time Scheduling,Tommaso Cucinotta; Dhaval Giani; Dario Faggioli; Fabio Checconi,,vhpc2010.txt
-5,2010,paper,Exploring I/O Virtualization Data Paths for MPI Applications in a Cluster of VMs: A Networking Perspective,Anastassios Nanos; Georgios I. Goumas; Nectarios Koziris,,vhpc2010.txt
-5,2010,paper,Building an Operator CDN the Virtual Way,Hareesh Puthalath; Karl-Åke Persson; Bob Melander; Johan Kölhi; Victor Souza; Stefan Hellkvist; Jan-Erik Mångs,,vhpc2010.txt
-5,2010,paper,A Survey Analysis of Memory Elasticity Techniques,Artur Baruchi; Edson T. Midorikawa,,vhpc2010.txt
-5,2010,paper,Vista s: Towards Behavioural Cloud Control,Alan Wood; Yining Zhao,,vhpc2010.txt
-6,2011,paper,Group-Based Memory Deduplication for Virtualized Clouds,Sangwook Kim; Hwanju Kim; Joonwon Lee,,vhpc2011.txt
-6,2011,paper,A Smart HPC Interconnect for Clusters of Virtual Machines,Anastassios Nanos; Nikos Nikoleris; Stratos Psomadakis; Elisavet Kozyri; Nectarios Koziris,,vhpc2011.txt
-6,2011,paper,Coexisting Scheduling Policies Boosting I/O Virtual Machines,Dimitris Aragiorgis; Anastassios Nanos; Nectarios Koziris,,vhpc2011.txt
-6,2011,paper,PIGA-Virt: An Advanced Distributed MAC Protection of Virtual Systems,Jérémy Briffaut; E. Lefebvre; Jonathan Rouzaud-Cornabas; Christian Toinard,,vhpc2011.txt
-6,2011,paper,An Economic Approach for Application QoS Management in Clouds,Stefania Costache; Nikos Parlavantzas; Christine Morin; Samuel Kortas,,vhpc2011.txt
-6,2011,paper,Evaluation of the HPC Challenge Benchmarks in Virtualized Environments,Piotr Luszczek; Eric Meek; Shirley Moore; Daniel Terpstra; Vincent M. Weaver; Jack J. Dongarra,,vhpc2011.txt
-6,2011,paper,"DISCOVERY, Beyond the Clouds - DIStributed and COoperative Framework to Manage Virtual EnviRonments autonomicallY: A Prospective Study",Adrien Lebre; Paolo Anedda; Massimo Gaggero; Flavien Quesnel,,vhpc2011.txt
-6,2011,paper,Cooperative Dynamic Scheduling of Virtual Machines in Distributed Systems,Flavien Quesnel; Adrien Lebre,,vhpc2011.txt
-6,2011,paper,Large-Scale DNA Sequence Analysis in the Cloud: A Stream-Based Approach,Romeo Kienzler; Rémy Bruggmann; Anand Ranganathan; Nesime Tatbul,,vhpc2011.txt
-7,2012,paper,Pre-Copy and Post-Copy VM Live Migration for Memory Intensive Applications,Aidan Shribman; Benoit Hudzia,,vhpc2012.txt
-7,2012,paper,Xen2MX: Towards High-Performance Communication in the Cloud,Anastassios Nanos; Nectarios Koziris,,vhpc2012.txt
-7,2012,paper,Themis: Energy Efficient Management of Workloads in Virtualized Data Centers,Gaurav Dhiman; Vasileios Kontorinis; Raid Zuhair Ayoub; Liuyi Eric Zhang; Chris Sadler; Dean M. Tullsen; Tajana Simunic Rosing,,vhpc2012.txt
-7,2012,paper,Runtime Virtual Machine Recontextualization for Clouds,Django Armstrong; Daniel Espling; Johan Tordsson; Karim Djemame; Erik Elmroth,,vhpc2012.txt
-7,2012,paper,GaaS: Customized Grids in the Clouds,Giovanni Battista Barone; Roberto Bifulco; Vania Boccia; Davide Bottalico; Roberto Canonico; Luisa Carracciuolo,,vhpc2012.txt
-8,2013,paper,Maximizing performance with cloud-virtualized dataflow engine co-processors (abstract only),Jacob Bower,,vhpc2013.txt
-8,2013,paper,Integration of high-performance computing into a VCL cloud,Patrick Dreher; Mladen A. Vouk,,vhpc2013.txt
-8,2013,paper,The evolution of the ARM architecture towards big data and the data-centre (abstract only),John Goodacre,,vhpc2013.txt
-8,2013,paper,Flexible storage for HPC clouds with Archipelago and Ceph (abstract only),Vangelis Koukis,,vhpc2013.txt
-8,2013,paper,The benefits and challenges of vHPC and cloud computing (abstract only),Josh Simons,,vhpc2013.txt
-9,2014,paper,Migration Techniques in HPC Environments,Simon Pickartz; Ramy Gad; Stefan Lankes; Lars Nagel; Tim Süß; André Brinkmann; Stephan Krempel,,vhpc2014.txt
-9,2014,paper,Planning Live-Migrations to Prepare Servers for Maintenance,Vincent Kherbache; Eric Madelaine; Fabien Hermenier,,vhpc2014.txt
-9,2014,paper,Virtual Cluster Deployment with Dynamically Detachable Remote Shared Storage,Yusuke Tanimura; Takahiro Hamanishi,,vhpc2014.txt
-9,2014,paper,Hecatonchire: Towards Multi-host Virtual Machines by Server Disaggregation,Petter Svärd; Benoit Hudzia; Johan Tordsson; Erik Elmroth,,vhpc2014.txt
-10,2015,paper,A Simplified TDP with Large Tables,Yu Zhang,,vhpc2015.txt
-10,2015,paper,GPGPU Virtualisation with Multi-API Support Using Containers,John Walsh; Jonathan Dukes,,vhpc2015.txt
-10,2015,paper,Performance Evaluation of Containers for HPC,Cristian Ruiz; Emmanuel Jeanvoine; Lucas Nussbaum,,vhpc2015.txt
-10,2015,paper,The Virtual Puppet Master: Adaptive Streaming on Top of an SDN-Enabled Virtual Infrastructure,Roberto Canonico; Enrico De Maio; Pasquale Di Rienzo; Simon Pietro Romano,,vhpc2015.txt
-11,2016,paper,Accelerating Application Migration in HPC,Ramy Gad; Simon Pickartz; Tim Süß; Lars Nagel; Stefan Lankes; André Brinkmann,,vhpc2016.txt
-11,2016,paper,Migrating LinuX Containers Using CRIU,Simon Pickartz; Niklas Eiling; Stefan Lankes; Lukas Razik; Antonello Monti,,vhpc2016.txt
-11,2016,paper,Providing Security in Container-Based HPC Runtime Environments,Holger Gantikow; Christoph Reich; Martin Knahl; Nathan L. Clarke,,vhpc2016.txt
-12,2017,paper,A Survey of Fast Packet I/O Technologies for Network Function Virtualization,Giuseppe Lettieri; Vincenzo Maffione; Luigi Rizzo,,vhpc2017.txt
-12,2017,paper,Machine Learning Using Virtualized GPUs in Cloud Environments,Uday Kurkure; Hari Sivaraman; Lan Vu,,vhpc2017.txt
-12,2017,paper,A Locality-Aware Communication Layer for Virtualized Clusters,Simon Pickartz; Jonas Baude; Stefan Lankes; Antonello Monti,,vhpc2017.txt
-12,2017,paper,YASMIN: Efficient Intra-node Communication Using Generic Sockets,Michalis Rozis; Stefanos Gerangelos; Nectarios Koziris,,vhpc2017.txt
-12,2017,paper,Dynamic Paging Method Switching - An Implementation for KVM,Yu Zhang; Peter Tröger; Matthias Werner,,vhpc2017.txt
-12,2017,paper,Aggregating and Managing Memory Across Computing Nodes in Cloud Environments,Luis A. Garrido; Paul M. Carpenter,,vhpc2017.txt
-13,2018,paper,utmem: Towards Memory Elasticity in Cloud Workloads,Aimilios Tsalapatis; Stefanos Gerangelos; Stratos Psomadakis; Konstantinos Papazafeiropoulos; Nectarios Koziris,,vhpc2018.txt
-13,2018,paper,Efficient Live Migration of Linux Containers,Radostin Stoyanov; Martin J. Kollingbaum,,vhpc2018.txt
-14,2019,paper,On the Use of Kernel Bypass Mechanisms for High-Performance Inter-container Communications,Gabriele Ara; Luca Abeni; Tommaso Cucinotta; Carlo Vitucci,,vhpc2019.txt
-14,2019,paper,Continuous-Action Reinforcement Learning for Memory Allocation in Virtualized Servers,Luis A. Garrido; Rajiv Nishtala; Paul M. Carpenter,,vhpc2019.txt
-14,2019,paper,Container Orchestration on HPC Clusters,Marco Enrico Piras; Luca Pireddu; Marco Moro; Gianluigi Zanetti,,vhpc2019.txt
-14,2019,paper,Data Pallets: Containerizing Storage for Reproducibility and Traceability,Jay F. Lofstead; Joshua Baker; Andrew Younge,,vhpc2019.txt
-14,2019,paper,Sarus: Highly Scalable Docker Containers for HPC Systems,Lucas Benedicic; Felipe A. Cruz; Alberto Madonna; Kean Mariotti,,vhpc2019.txt
-14,2019,paper,Singularity GPU Containers Execution on HPC Cluster,Giuseppa Muscianisi; Giuseppe Fiameni; Abdulrahman Azab,,vhpc2019.txt
-14,2019,paper,"A Multitenant Container Platform with OKD, Harbor Registry and ELK",Jarle Bjørgeengen,,vhpc2019.txt
-14,2019,paper,Enabling GPU-Enhanced Computer Vision and Machine Learning Research Using Containers,Martial Michel; Nicholas Burnett,,vhpc2019.txt
-15,2020,paper,Service Function Chaining Based on Segment Routing Using P4 and SR-IOV (P4-SFC),Andreas Stockmayer; Stephan Hinselmann; Marco Häberle; Michael Menth,,vhpc2020.txt
-15,2020,paper,Seamlessly Managing HPC Workloads Through Kubernetes,Sergio López-Huguet; J. Damian Segrelles Quilis; Marek Kasztelnik; Marian Bubak; Ignacio Blanquer,,vhpc2020.txt
-15,2020,paper,Interference-Aware Orchestration in Kubernetes,Achilleas Tzenetopoulos; Dimosthenis Masouros; Sotirios Xydis; Dimitrios Soudris,,vhpc2020.txt
-15,2020,paper,"RustyHermit: A Scalable, Rust-Based Virtual Execution Environment",Stefan Lankes; Jonathan Klimt; Jens Breitbart; Simon Pickartz,,vhpc2020.txt
-15,2020,paper,Rootless Containers with Podman for HPC,Holger Gantikow; Steffen Walter; Christoph Reich,,vhpc2020.txt
-15,2020,paper,Bioinformatics Application with Kubeflow for Batch Processing in Clouds,David Yu Yuan; Tony Wildish,,vhpc2020.txt
-15,2020,paper,"Converging HPC, Big Data and Cloud Technologies for Precision Agriculture Data Analytics on Supercomputers",Yiannis Georgiou; Naweiluo Zhou; Li Zhong; Dennis Hoppe; Marcin Pospieszny; Nikela Papadopoulou; Kostis Nikas; Orestis Lagkas Nikolos; Pavlos Kranas; Sophia Karagiorgou; Eric Pascolo; Michael Mercier; Pedro Velho,,vhpc2020.txt
-16,2021,paper,A Scalable Cloud Deployment Architecture for High-Performance Real-Time Online Applications,Sezar Jarrous-Holtrup; Folker Schamel; Kerstin Hofer; Sergei Gorlatch,,vhpc2021.txt
-16,2021,paper,Leveraging HW Approximation for Exploiting Performance-Energy Trade-offs Within the Edge-Cloud Computing Continuum,Argyris Kokkinis; Aggelos Ferikoglou; Dimitrios Danopoulos; Dimosthenis Masouros; Kostas Siozios,,vhpc2021.txt
-16,2021,paper,Datashim and Its Applications in Bioinformatics,Yiannis Gkoufas; David Yu Yuan; Christian Pinto; Panos K. Koutsovasilis; Srikumar Venugopal,,vhpc2021.txt
-16,2021,paper,FaaS and Curious: Performance Implications of Serverless Functions on Edge Computing Platforms,Achilleas Tzenetopoulos; Evangelos Apostolakis; Aphrodite Tzomaka; Christos Papakostopoulos; Konstantinos Stavrakakis; Manolis Katsaragakis; Ioannis Oroutzoglou; Dimosthenis Masouros; Sotirios Xydis; Dimitrios Soudris,,vhpc2021.txt
-16,2021,paper,Differentiated Performance in NoSQL Database Access for Hybrid Cloud-HPC Workloads,Remo Andreoli; Tommaso Cucinotta,,vhpc2021.txt
-17,2022,paper,"Virtual Clusters: Isolated, Containerized HPC Environments in Kubernetes",George Zervas; Antony Chazapis; Yannis Sfakianakis; Christos Kozanitis; Angelos Bilas,,vhpc2022.txt
-17,2022,paper,Analyzing Unikernel Support for HPC: Experimental Study of OpenMP,Pierre Jacquot; Pierre Olivier; Christian Perez; Abdulrahman Azab,,vhpc2022.txt
-17,2022,paper,On the Use of Linux Real-Time Features for RAN Packet Processing in Cloud Environments,Luca Abeni; Tommaso Cucinotta; Balázs Pinczel; Péter Mátray; Murali Krishna Srinivasan; Tobias Lindquist,,vhpc2022.txt
-17,2022,paper,eBPF-based Extensible Paravirtualization,Luigi Leonardi; Giuseppe Lettieri; Giacomo Pellicci,,vhpc2022.txt
-18,2023,paper,Improving Live Migration Efficiency in QEMU: A Paravirtualized Approach,Filippo Storniolo; Luigi Leonardi; Giuseppe Lettieri,,vhpc2023.txt
-18,2023,paper,Performance Losses with Virtualization: Comparing Bare Metal to VMs and Containers,Jonatan Baumgartner; Christophe Lillo; Sébastien Rumley,,vhpc2023.txt
-18,2023,paper,Real-Time Unikernels: A First Look,Luca Abeni,,vhpc2023.txt
-18,2023,paper,Accelerating Scientific Applications with the Quantum Edge: A Drug Design Use Case,Vincenzo De Maio; Ivona Brandic,,vhpc2023.txt
-18,2023,paper,Event-Driven Chaos Testing for Containerized Applications,Fotis Nikolaidis; Antony Chazapis; Manolis Marazakis; Angelos Bilas,,vhpc2023.txt
-19,2024,paper,An Investigation of the Linux Virtual Networking Latencies,Luca Abeni; Harald Gustafsson; Fredrik Svensson; Tommaso Cucinotta,,vhpc2024.txt
-19,2024,paper,Performance Implications of SEV Virtual Machine Live Migration,Jian-Lin Li; Shih-Wei Li,,vhpc2024.txt
-19,2024,paper,Boosting Serverless Computing: A Survey on Architecture Designs and Accelerator Support for Serverless Platforms,Valerio Besozzi; Patrizio Dazzi,,vhpc2024.txt
-19,2024,paper,LLMs for Virtualized Networking Infrastructures: An Industrial Report,Luigi Pannocchi; Sourav Lahiri; Silvia Fichera; Antonino Artale; Tommaso Cucinotta,,vhpc2024.txt
-19,2024,paper,Towards Using Partitioned GPU Virtual Functions for Mixture of Experts,Vignesh Chander; Tony Yi; Jerry Jiang; Vamsi Alla,,vhpc2024.txt
+edition,year,kind,title,people,session,track,programme
+2,2007,paper,Virtualization Techniques in Network Emulation Systems,Roberto Canonico; Pasquale Di Gennaro; Vittorio Manetti; Giorgio Ventre,,,vhpc2007.txt
+2,2007,paper,SOA Based Control Plane for Virtual Clusters,Paolo Anedda; Simone Manca; Massimo Gaggero; Gianluigi Zanetti,,,vhpc2007.txt
+2,2007,paper,Grid Virtual Laboratory Architecture,Eduardo Grosclaude; Francisco López Luro; Mario Leandro Bertogna,,,vhpc2007.txt
+2,2007,paper,Information Service of Virtual Machine Pool for Grid Computing,Marcel Kunze; Lizhe Wang,,,vhpc2007.txt
+2,2007,paper,Virtual Cluster Management with Xen,Nikhil Bhatia; Jeffrey S. Vetter,,,vhpc2007.txt
+2,2007,paper,Deploying and Managing Xen Sites with XSM,Felipe Franciosi; Jean Paulo Orengo; Mauro Storch; Felipe G. Grazziotin; Tiago Ferreto; César A. F. De Rose,,,vhpc2007.txt
+2,2007,paper,Xen Management with SmartFrog,Xavier Grehant; Olivier Pernet; Sverre Jarp; Isabelle M. Demeure; Peter Toft,,,vhpc2007.txt
+2,2007,paper,Integrating Xen with the Quattor Fabric Management System,Stephen Childs; Brian A. Coghlan,,,vhpc2007.txt
+2,2007,paper,Getting 10 Gb/s from Xen: Safe and Fast Device Access from Unprivileged Domains,Kieran Mansley; Greg Law; David Riddoch; Guido Barzini; Neil Turton; Steven Pope,,,vhpc2007.txt
+3,2008,paper,Tools and Techniques for Managing Virtual Machine Images,Håvard K. F. Bjerke; Dimitar Shiyachki; Andreas Unterkircher; Irfan Habib,,,vhpc2008.txt
+3,2008,paper,Dynamic on Demand Virtual Clusters in Grid,Mario Leandro Bertogna; Eduardo Grosclaude; Marcelo R. Naiouf; Armando De Giusti; Emilio Luque,,,vhpc2008.txt
+3,2008,paper,Dynamic Provisioning of Virtual Clusters for Grid Computing,Manuel Rodríguez; Daniel Tapiador; Javier Fontán; Eduardo Huedo; Rubén S. Montero; Ignacio Martín Llorente,,,vhpc2008.txt
+3,2008,paper,Dynamic Resources Management of Virtual Appliances on a Computational Cluster,Alexander A. Moskovsky; Artem Y. Pervin; Bruce J. Walker,,,vhpc2008.txt
+3,2008,paper,Complementarity between Virtualization and Single System Image Technologies,Jérôme Gallard; Geoffroy Vallée; Adrien Lebre; Christine Morin; Pascal Gallard; Stephen L. Scott,,,vhpc2008.txt
+3,2008,paper,Efficient Shared Memory Message Passing for Inter-VM Communications,François Diakhaté; Marc Pérache; Raymond Namyst; Hervé Jourdren,,,vhpc2008.txt
+3,2008,paper,An Analysis of HPC Benchmarks in Virtual Machine Environments,Anand Tikotekar; Geoffroy Vallée; Thomas J. Naughton; Hong Ong; Christian Engelmann; Stephen L. Scott,,,vhpc2008.txt
+4,2009,paper,SSD-HDD-Hybrid Virtual Disk in Consolidated Environments,Heeseung Jo; Youngjin Kwon; Hwanju Kim; Euiseong Seo; Joonwon Lee; Seungryoul Maeng,,,vhpc2009.txt
+4,2009,paper,An Efficient Implementation of GPU Virtualization in High Performance Clusters,José Duato; Francisco D. Igual; Rafael Mayo; Antonio J. Peña; Enrique S. Quintana-Ortí; Federico Silla,,,vhpc2009.txt
+4,2009,paper,MyriXen: Message Passing in Xen Virtual Machines over Myrinet and Ethernet,Anastassios Nanos; Nectarios Koziris,,,vhpc2009.txt
+4,2009,paper,Virtage: Server Virtualization with Hardware Transparency,Hitoshi Ueno; Satomi Hasegawa; Tomohide Hasegawa,,,vhpc2009.txt
+4,2009,paper,Scalable Repositories for Virtual Clusters,Paolo Anedda; Simone Leo; Massimo Gaggero; Gianluigi Zanetti,,,vhpc2009.txt
+4,2009,paper,Dynamic Virtual Cluster Reconfiguration for Efficient IaaS Provisioning,Vittorio Manetti; Pasquale Di Gennaro; Roberto Bifulco; Roberto Canonico; Giorgio Ventre,,,vhpc2009.txt
+4,2009,paper,Performance Measurement of a Private Cloud in the OpenCirrusTM Testbed,Christian Baun; Marcel Kunze,,,vhpc2009.txt
+4,2009,paper,Providing Grid Services Based on Virtualization and Cloud Technologies,Javier López Cacheiro; Carlos Fernández; Esteban Freire; Sergio Díaz; Álvaro Simón,,,vhpc2009.txt
+4,2009,paper,Real-Time Issues in Live Migration of Virtual Machines,Fabio Checconi; Tommaso Cucinotta; Manuel Stein,,,vhpc2009.txt
+5,2010,paper,The Effect of Multi-core on HPC Applications in Virtualized Systems,Jaeung Han; Jeongseob Ahn; Changdae Kim; Youngjin Kwon; Young-ri Choi; Jaehyuk Huh,,,vhpc2010.txt
+5,2010,paper,Proposal of Virtual Network Configuration Acquisition Function for Data Center Operations and Management System,Hideki Okita; Masahiro Yoshizawa; Keitaro Uehara; Kazuhiko Mizuno; Toshiaki Tarui; Ken Naono,,,vhpc2010.txt
+5,2010,paper,Security and Performance Trade-off in PerfCloud,Valentina Casola; Antonio Cuomo; Massimiliano Rak; Umberto Villano,,,vhpc2010.txt
+5,2010,paper,A Distributed and Collaborative Dynamic Load Balancer for Virtual Machine,Jonathan Rouzaud-Cornabas,,,vhpc2010.txt
+5,2010,paper,Towards GPGPU Assisted Computing in Virtualized Environments,Thilo Schmitt; Alexander Weggerle; Christian Himpel; Peter Schulthess,,,vhpc2010.txt
+5,2010,paper,Providing Performance Guarantees to Virtual Machines Using Real-Time Scheduling,Tommaso Cucinotta; Dhaval Giani; Dario Faggioli; Fabio Checconi,,,vhpc2010.txt
+5,2010,paper,Exploring I/O Virtualization Data Paths for MPI Applications in a Cluster of VMs: A Networking Perspective,Anastassios Nanos; Georgios I. Goumas; Nectarios Koziris,,,vhpc2010.txt
+5,2010,paper,Building an Operator CDN the Virtual Way,Hareesh Puthalath; Karl-Åke Persson; Bob Melander; Johan Kölhi; Victor Souza; Stefan Hellkvist; Jan-Erik Mångs,,,vhpc2010.txt
+5,2010,paper,A Survey Analysis of Memory Elasticity Techniques,Artur Baruchi; Edson T. Midorikawa,,,vhpc2010.txt
+5,2010,paper,Vista s: Towards Behavioural Cloud Control,Alan Wood; Yining Zhao,,,vhpc2010.txt
+6,2011,paper,Group-Based Memory Deduplication for Virtualized Clouds,Sangwook Kim; Hwanju Kim; Joonwon Lee,,,vhpc2011.txt
+6,2011,paper,A Smart HPC Interconnect for Clusters of Virtual Machines,Anastassios Nanos; Nikos Nikoleris; Stratos Psomadakis; Elisavet Kozyri; Nectarios Koziris,,,vhpc2011.txt
+6,2011,paper,Coexisting Scheduling Policies Boosting I/O Virtual Machines,Dimitris Aragiorgis; Anastassios Nanos; Nectarios Koziris,,,vhpc2011.txt
+6,2011,paper,PIGA-Virt: An Advanced Distributed MAC Protection of Virtual Systems,Jérémy Briffaut; E. Lefebvre; Jonathan Rouzaud-Cornabas; Christian Toinard,,,vhpc2011.txt
+6,2011,paper,An Economic Approach for Application QoS Management in Clouds,Stefania Costache; Nikos Parlavantzas; Christine Morin; Samuel Kortas,,,vhpc2011.txt
+6,2011,paper,Evaluation of the HPC Challenge Benchmarks in Virtualized Environments,Piotr Luszczek; Eric Meek; Shirley Moore; Daniel Terpstra; Vincent M. Weaver; Jack J. Dongarra,,,vhpc2011.txt
+6,2011,paper,"DISCOVERY, Beyond the Clouds - DIStributed and COoperative Framework to Manage Virtual EnviRonments autonomicallY: A Prospective Study",Adrien Lebre; Paolo Anedda; Massimo Gaggero; Flavien Quesnel,,,vhpc2011.txt
+6,2011,paper,Cooperative Dynamic Scheduling of Virtual Machines in Distributed Systems,Flavien Quesnel; Adrien Lebre,,,vhpc2011.txt
+6,2011,paper,Large-Scale DNA Sequence Analysis in the Cloud: A Stream-Based Approach,Romeo Kienzler; Rémy Bruggmann; Anand Ranganathan; Nesime Tatbul,,,vhpc2011.txt
+7,2012,paper,Pre-Copy and Post-Copy VM Live Migration for Memory Intensive Applications,Aidan Shribman; Benoit Hudzia,,,vhpc2012.txt
+7,2012,paper,Xen2MX: Towards High-Performance Communication in the Cloud,Anastassios Nanos; Nectarios Koziris,,,vhpc2012.txt
+7,2012,paper,Themis: Energy Efficient Management of Workloads in Virtualized Data Centers,Gaurav Dhiman; Vasileios Kontorinis; Raid Zuhair Ayoub; Liuyi Eric Zhang; Chris Sadler; Dean M. Tullsen; Tajana Simunic Rosing,,,vhpc2012.txt
+7,2012,paper,Runtime Virtual Machine Recontextualization for Clouds,Django Armstrong; Daniel Espling; Johan Tordsson; Karim Djemame; Erik Elmroth,,,vhpc2012.txt
+7,2012,paper,GaaS: Customized Grids in the Clouds,Giovanni Battista Barone; Roberto Bifulco; Vania Boccia; Davide Bottalico; Roberto Canonico; Luisa Carracciuolo,,,vhpc2012.txt
+8,2013,paper,Maximizing performance with cloud-virtualized dataflow engine co-processors (abstract only),Jacob Bower,,,vhpc2013.txt
+8,2013,paper,Integration of high-performance computing into a VCL cloud,Patrick Dreher; Mladen A. Vouk,,,vhpc2013.txt
+8,2013,paper,The evolution of the ARM architecture towards big data and the data-centre (abstract only),John Goodacre,,,vhpc2013.txt
+8,2013,paper,Flexible storage for HPC clouds with Archipelago and Ceph (abstract only),Vangelis Koukis,,,vhpc2013.txt
+8,2013,paper,The benefits and challenges of vHPC and cloud computing (abstract only),Josh Simons,,,vhpc2013.txt
+9,2014,paper,Migration Techniques in HPC Environments,Simon Pickartz; Ramy Gad; Stefan Lankes; Lars Nagel; Tim Süß; André Brinkmann; Stephan Krempel,,,vhpc2014.txt
+9,2014,paper,Planning Live-Migrations to Prepare Servers for Maintenance,Vincent Kherbache; Eric Madelaine; Fabien Hermenier,,,vhpc2014.txt
+9,2014,paper,Virtual Cluster Deployment with Dynamically Detachable Remote Shared Storage,Yusuke Tanimura; Takahiro Hamanishi,,,vhpc2014.txt
+9,2014,paper,Hecatonchire: Towards Multi-host Virtual Machines by Server Disaggregation,Petter Svärd; Benoit Hudzia; Johan Tordsson; Erik Elmroth,,,vhpc2014.txt
+10,2015,paper,A Simplified TDP with Large Tables,Yu Zhang,,,vhpc2015.txt
+10,2015,paper,GPGPU Virtualisation with Multi-API Support Using Containers,John Walsh; Jonathan Dukes,,,vhpc2015.txt
+10,2015,paper,Performance Evaluation of Containers for HPC,Cristian Ruiz; Emmanuel Jeanvoine; Lucas Nussbaum,,,vhpc2015.txt
+10,2015,paper,The Virtual Puppet Master: Adaptive Streaming on Top of an SDN-Enabled Virtual Infrastructure,Roberto Canonico; Enrico De Maio; Pasquale Di Rienzo; Simon Pietro Romano,,,vhpc2015.txt
+11,2016,paper,Accelerating Application Migration in HPC,Ramy Gad; Simon Pickartz; Tim Süß; Lars Nagel; Stefan Lankes; André Brinkmann,,,vhpc2016.txt
+11,2016,paper,Migrating LinuX Containers Using CRIU,Simon Pickartz; Niklas Eiling; Stefan Lankes; Lukas Razik; Antonello Monti,,,vhpc2016.txt
+11,2016,paper,Providing Security in Container-Based HPC Runtime Environments,Holger Gantikow; Christoph Reich; Martin Knahl; Nathan L. Clarke,,,vhpc2016.txt
+12,2017,paper,A Survey of Fast Packet I/O Technologies for Network Function Virtualization,Giuseppe Lettieri; Vincenzo Maffione; Luigi Rizzo,,,vhpc2017.txt
+12,2017,paper,Machine Learning Using Virtualized GPUs in Cloud Environments,Uday Kurkure; Hari Sivaraman; Lan Vu,,,vhpc2017.txt
+12,2017,paper,A Locality-Aware Communication Layer for Virtualized Clusters,Simon Pickartz; Jonas Baude; Stefan Lankes; Antonello Monti,,,vhpc2017.txt
+12,2017,paper,YASMIN: Efficient Intra-node Communication Using Generic Sockets,Michalis Rozis; Stefanos Gerangelos; Nectarios Koziris,,,vhpc2017.txt
+12,2017,paper,Dynamic Paging Method Switching - An Implementation for KVM,Yu Zhang; Peter Tröger; Matthias Werner,,,vhpc2017.txt
+12,2017,paper,Aggregating and Managing Memory Across Computing Nodes in Cloud Environments,Luis A. Garrido; Paul M. Carpenter,,,vhpc2017.txt
+13,2018,paper,utmem: Towards Memory Elasticity in Cloud Workloads,Aimilios Tsalapatis; Stefanos Gerangelos; Stratos Psomadakis; Konstantinos Papazafeiropoulos; Nectarios Koziris,,,vhpc2018.txt
+13,2018,paper,Efficient Live Migration of Linux Containers,Radostin Stoyanov; Martin J. Kollingbaum,,,vhpc2018.txt
+14,2019,paper,On the Use of Kernel Bypass Mechanisms for High-Performance Inter-container Communications,Gabriele Ara; Luca Abeni; Tommaso Cucinotta; Carlo Vitucci,,,vhpc2019.txt
+14,2019,paper,Continuous-Action Reinforcement Learning for Memory Allocation in Virtualized Servers,Luis A. Garrido; Rajiv Nishtala; Paul M. Carpenter,,,vhpc2019.txt
+14,2019,paper,Container Orchestration on HPC Clusters,Marco Enrico Piras; Luca Pireddu; Marco Moro; Gianluigi Zanetti,,,vhpc2019.txt
+14,2019,paper,Data Pallets: Containerizing Storage for Reproducibility and Traceability,Jay F. Lofstead; Joshua Baker; Andrew Younge,,,vhpc2019.txt
+14,2019,paper,Sarus: Highly Scalable Docker Containers for HPC Systems,Lucas Benedicic; Felipe A. Cruz; Alberto Madonna; Kean Mariotti,,,vhpc2019.txt
+14,2019,paper,Singularity GPU Containers Execution on HPC Cluster,Giuseppa Muscianisi; Giuseppe Fiameni; Abdulrahman Azab,,,vhpc2019.txt
+14,2019,paper,"A Multitenant Container Platform with OKD, Harbor Registry and ELK",Jarle Bjørgeengen,,,vhpc2019.txt
+14,2019,paper,Enabling GPU-Enhanced Computer Vision and Machine Learning Research Using Containers,Martial Michel; Nicholas Burnett,,,vhpc2019.txt
+15,2020,paper,Service Function Chaining Based on Segment Routing Using P4 and SR-IOV (P4-SFC),Andreas Stockmayer; Stephan Hinselmann; Marco Häberle; Michael Menth,,,vhpc2020.txt
+15,2020,paper,Seamlessly Managing HPC Workloads Through Kubernetes,Sergio López-Huguet; J. Damian Segrelles Quilis; Marek Kasztelnik; Marian Bubak; Ignacio Blanquer,,,vhpc2020.txt
+15,2020,paper,Interference-Aware Orchestration in Kubernetes,Achilleas Tzenetopoulos; Dimosthenis Masouros; Sotirios Xydis; Dimitrios Soudris,,,vhpc2020.txt
+15,2020,paper,"RustyHermit: A Scalable, Rust-Based Virtual Execution Environment",Stefan Lankes; Jonathan Klimt; Jens Breitbart; Simon Pickartz,,,vhpc2020.txt
+15,2020,paper,Rootless Containers with Podman for HPC,Holger Gantikow; Steffen Walter; Christoph Reich,,,vhpc2020.txt
+15,2020,paper,Bioinformatics Application with Kubeflow for Batch Processing in Clouds,David Yu Yuan; Tony Wildish,,,vhpc2020.txt
+15,2020,paper,"Converging HPC, Big Data and Cloud Technologies for Precision Agriculture Data Analytics on Supercomputers",Yiannis Georgiou; Naweiluo Zhou; Li Zhong; Dennis Hoppe; Marcin Pospieszny; Nikela Papadopoulou; Kostis Nikas; Orestis Lagkas Nikolos; Pavlos Kranas; Sophia Karagiorgou; Eric Pascolo; Michael Mercier; Pedro Velho,,,vhpc2020.txt
+16,2021,paper,A Scalable Cloud Deployment Architecture for High-Performance Real-Time Online Applications,Sezar Jarrous-Holtrup; Folker Schamel; Kerstin Hofer; Sergei Gorlatch,,,vhpc2021.txt
+16,2021,paper,Leveraging HW Approximation for Exploiting Performance-Energy Trade-offs Within the Edge-Cloud Computing Continuum,Argyris Kokkinis; Aggelos Ferikoglou; Dimitrios Danopoulos; Dimosthenis Masouros; Kostas Siozios,,,vhpc2021.txt
+16,2021,paper,Datashim and Its Applications in Bioinformatics,Yiannis Gkoufas; David Yu Yuan; Christian Pinto; Panos K. Koutsovasilis; Srikumar Venugopal,,,vhpc2021.txt
+16,2021,paper,FaaS and Curious: Performance Implications of Serverless Functions on Edge Computing Platforms,Achilleas Tzenetopoulos; Evangelos Apostolakis; Aphrodite Tzomaka; Christos Papakostopoulos; Konstantinos Stavrakakis; Manolis Katsaragakis; Ioannis Oroutzoglou; Dimosthenis Masouros; Sotirios Xydis; Dimitrios Soudris,,,vhpc2021.txt
+16,2021,paper,Differentiated Performance in NoSQL Database Access for Hybrid Cloud-HPC Workloads,Remo Andreoli; Tommaso Cucinotta,,,vhpc2021.txt
+17,2022,paper,"Virtual Clusters: Isolated, Containerized HPC Environments in Kubernetes",George Zervas; Antony Chazapis; Yannis Sfakianakis; Christos Kozanitis; Angelos Bilas,,,vhpc2022.txt
+17,2022,paper,Analyzing Unikernel Support for HPC: Experimental Study of OpenMP,Pierre Jacquot; Pierre Olivier; Christian Perez; Abdulrahman Azab,,,vhpc2022.txt
+17,2022,paper,On the Use of Linux Real-Time Features for RAN Packet Processing in Cloud Environments,Luca Abeni; Tommaso Cucinotta; Balázs Pinczel; Péter Mátray; Murali Krishna Srinivasan; Tobias Lindquist,,,vhpc2022.txt
+17,2022,paper,eBPF-based Extensible Paravirtualization,Luigi Leonardi; Giuseppe Lettieri; Giacomo Pellicci,,,vhpc2022.txt
+18,2023,paper,Improving Live Migration Efficiency in QEMU: A Paravirtualized Approach,Filippo Storniolo; Luigi Leonardi; Giuseppe Lettieri,,,vhpc2023.txt
+18,2023,paper,Performance Losses with Virtualization: Comparing Bare Metal to VMs and Containers,Jonatan Baumgartner; Christophe Lillo; Sébastien Rumley,,,vhpc2023.txt
+18,2023,paper,Real-Time Unikernels: A First Look,Luca Abeni,,,vhpc2023.txt
+18,2023,paper,Accelerating Scientific Applications with the Quantum Edge: A Drug Design Use Case,Vincenzo De Maio; Ivona Brandic,,,vhpc2023.txt
+18,2023,paper,Event-Driven Chaos Testing for Containerized Applications,Fotis Nikolaidis; Antony Chazapis; Manolis Marazakis; Angelos Bilas,,,vhpc2023.txt
+19,2024,paper,An Investigation of the Linux Virtual Networking Latencies,Luca Abeni; Harald Gustafsson; Fredrik Svensson; Tommaso Cucinotta,,,vhpc2024.txt
+19,2024,paper,Performance Implications of SEV Virtual Machine Live Migration,Jian-Lin Li; Shih-Wei Li,,,vhpc2024.txt
+19,2024,paper,Boosting Serverless Computing: A Survey on Architecture Designs and Accelerator Support for Serverless Platforms,Valerio Besozzi; Patrizio Dazzi,,,vhpc2024.txt
+19,2024,paper,LLMs for Virtualized Networking Infrastructures: An Industrial Report,Luigi Pannocchi; Sourav Lahiri; Silvia Fichera; Antonino Artale; Tommaso Cucinotta,,,vhpc2024.txt
+19,2024,paper,Towards Using Partitioned GPU Virtual Functions for Mixture of Experts,Vignesh Chander; Tony Yi; Jerry Jiang; Vamsi Alla,,,vhpc2024.txt
