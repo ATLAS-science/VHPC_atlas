@@ -1,6 +1,6 @@
 # VHPC Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/VHPC_atlas/**
+**Open the atlas: https://atlas-science.github.io/VHPC_atlas/**
 
 A map of the people of **VHPC, the Workshop on Virtualization in High-Performance Cloud Computing**: a workshop on virtual machines and containers for supercomputing and cloud computing.
 

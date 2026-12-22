@@ -3,8 +3,8 @@ id: vhpc
 short: "VHPC"
 name: "Workshop on Virtualization in High-Performance Cloud Computing"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/VHPC_atlas
-site: https://zebozebo702.github.io/VHPC_atlas/
+repo: https://github.com/ATLAS-science/VHPC_atlas
+site: https://atlas-science.github.io/VHPC_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at VHPC, the Workshop on Virtualization in High-Performance Cloud Computing:
   a workshop on virtual machines and containers for supercomputing and cloud computing. It began in 2006 with Euro-Par in Dresden, met with Euro-Par until 2012, with SC in 2013, again with Euro-Par in 2014 and 2015, with ISC from 2016 to 2023, and with Euro-Par again in 2024.
